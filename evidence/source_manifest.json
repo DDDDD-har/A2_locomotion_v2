@@ -1,0 +1,34 @@
+[
+  {
+    "path": "/home/dan/simulation/Robot_sim/A2_0724_latest/a2_ppo/direct/env.py",
+    "sha256": "125abda7be9599bd859302fbc18b1638d12fb3fee549f0310ec49d4b05e415f0"
+  },
+  {
+    "path": "/home/dan/simulation/Robot_sim/A2_0724_latest/a2_ppo/direct/env_cfg.py",
+    "sha256": "2705effeae7a67c00eb3048910c679a74597c93c4e33d0d1e6bde7b865b1a9fa"
+  },
+  {
+    "path": "/home/dan/simulation/Robot_sim/A2_0724_latest/scripts/r172_unified.py",
+    "sha256": "89fdffe7a11284e913f66240a3a8697717e9c05ecf25d8862c9021acb3300e32"
+  },
+  {
+    "path": "/home/dan/simulation/Robot_sim/A2_0724_latest/docs/A2_HANDOFF_R172_20261021.md",
+    "sha256": "20dd9b5f7d22612e31239357b1280a776a3cc2f07ef7e32c375731f47b7027da"
+  },
+  {
+    "path": "/home/dan/simulation/unitree_rl_lab/source/unitree_rl_lab/unitree_rl_lab/tasks/locomotion/robots/g1/29dof/velocity_env_cfg.py",
+    "sha256": "f1a749c6b2783663f021211fdefa841076680f8aa7968e3f8c90103dad413ce1"
+  },
+  {
+    "path": "/home/dan/simulation/unitree_rl_lab/source/unitree_rl_lab/unitree_rl_lab/tasks/locomotion/robots/agibot/a2/velocity_env_cfg.py",
+    "sha256": "d3383d1e4e9dade2b6237ca98a6860a72c17ea0ef442a77cef1f3e09be4ab9b6"
+  },
+  {
+    "path": "/home/dan/simulation/rl_deploy/aimrl_sdk/examples/rl_deploy_basic.py",
+    "sha256": "6e09c12cfd2d77e5fde9e7b9ceee12130a81595c19b40dccfb48ac5b0a8973d1"
+  },
+  {
+    "path": "evidence/hardware_readonly_20261022.txt",
+    "sha256": "527efb7a84be4812b122271e987c3edac8abecbbed9456c092a2905e871000b7"
+  }
+]

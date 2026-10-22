@@ -1,0 +1,1 @@
+{"samples":1122,"nonfinite":0,"max_fk_ik_error_rad":6.6303712122739444e-05,"max_jacobian_finite_difference_error":9.3534735512434963e-11,"max_internal_power_error":1.7763568394002505e-15,"max_abs_motor_position_rad":0.34006275208966208,"envelope_pitch_rad":[-0.32,0],"envelope_roll_rad":[-0.04,0.04],"hardware_mapping_tested":false,"hardware_safe":false}

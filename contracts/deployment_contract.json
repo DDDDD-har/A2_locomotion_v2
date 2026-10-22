@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "status": "incomplete",
+  "target": "factory_motion_control",
+  "action": "RL_LOCOMOTION_DEFAULT",
+  "controller": "rl_controller",
+  "evidence": "evidence/hardware_readonly_20261022.txt",
+  "confirmed_file_metadata": {
+    "input": {
+      "name": "input",
+      "dtype": "float32",
+      "shape": [
+        1,
+        3036
+      ]
+    },
+    "outputs": [
+      {
+        "name": "output",
+        "dtype": "float32",
+        "shape": [
+          1,
+          12
+        ]
+      },
+      {
+        "name": "est_vel",
+        "dtype": "float32",
+        "shape": [
+          1,
+          3
+        ]
+      }
+    ],
+    "inspected_model": "model_0528.onnx",
+    "model_sha256": "de79bcd145669af9f2103a327c7076c280b74154baf4687738bb0a81447e8be6"
+  },
+  "observed_config": {
+    "robot_name": "raise_a2_p1d2_flagship",
+    "single_observation": 46,
+    "history_frames": 66,
+    "controller_dt_s": 0.001,
+    "inference_dt_s": 0.01,
+    "action_scale": 0.5
+  },
+  "scope": {
+    "selected_slot": null,
+    "validated_command_range": null,
+    "preserve_wbc_models": true
+  },
+  "requirements": {
+    "observation_fields_order_frames_units": {
+      "status": "unknown",
+      "value": null,
+      "evidence": []
+    },
+    "history_initialization_and_update": {
+      "status": "unknown",
+      "value": null,
+      "evidence": []
+    },
+    "normalization_and_clipping_order": {
+      "status": "unknown",
+      "value": null,
+      "evidence": []
+    },
+    "command_filter_and_phase": {
+      "status": "unknown",
+      "value": null,
+      "evidence": []
+    },
+    "action_history_and_postprocessing": {
+      "status": "unknown",
+      "value": null,
+      "evidence": []
+    },
+    "est_vel_semantics_and_consumers": {
+      "status": "unknown",
+      "value": null,
+      "evidence": []
+    },
+    "model_selection_and_switching": {
+      "status": "unknown",
+      "value": null,
+      "evidence": []
+    },
+    "startup_exit_and_control_ownership": {
+      "status": "unknown",
+      "value": null,
+      "evidence": []
+    },
+    "model_loading_constraints": {
+      "status": "unknown",
+      "value": null,
+      "evidence": []
+    },
+    "effective_config_resolution": {
+      "status": "unknown",
+      "value": null,
+      "evidence": []
+    },
+    "asset_variant_and_actuator_parity": {
+      "status": "unknown",
+      "value": null,
+      "evidence": []
+    },
+    "full_official_simulation_path": {
+      "status": "unknown",
+      "value": null,
+      "evidence": []
+    }
+  },
+  "validation": {
+    "numerical_parity": "not_run",
+    "closed_loop_simulation": "not_run",
+    "factory_loading": "not_run",
+    "hardware": "not_run"
+  }
+}

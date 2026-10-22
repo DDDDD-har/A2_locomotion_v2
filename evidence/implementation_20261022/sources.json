@@ -1,0 +1,20 @@
+{
+  "legacy": {
+    "path": "/home/dan/simulation/Robot_sim/A2_0724_latest",
+    "head": "b3294084a7d87e332036fa65874d6745fae51c86",
+    "status_sha256": "c7dea7be40b90d4a705de8a056a43992d9bd4590e6b1354a13f56ecd8c5d2906",
+    "status_entries": 1756
+  },
+  "unitree_reference": {
+    "path": "/home/dan/simulation/unitree_rl_lab",
+    "head": "4960b84732b0c2ec593dccbfe963fda1bcd7b1e3",
+    "status_sha256": "bf991fcfa5f7eaa0e168d0be953c794c3bdb76bfaa5352ef3d99433de5861e9f",
+    "status_entries": 22
+  },
+  "official_deploy": {
+    "path": "/home/dan/simulation/rl_deploy",
+    "head": "2f6f2f4d2a7058e527e15882fa32539baafa13a5",
+    "status_sha256": "3aef17eb7ac826f4a7ece3e4a0bfaaa4433a6ed00f3918a146fc420d3c59be16",
+    "status_entries": 5
+  }
+}

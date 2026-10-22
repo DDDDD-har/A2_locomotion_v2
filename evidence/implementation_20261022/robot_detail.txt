@@ -1,0 +1,413 @@
+# model_file: "policy_1.pt"
+model_file_walk1: "model_0528.onnx"
+model_file_walk2: "model_0805_1.onnx"
+model_file_walk3: "model_0815.onnx"
+model_file_walk4: "model_0924.onnx"
+model_file_walk5: "model_1021.onnx"
+model_file_terrain: "terrain1.onnx"
+# model_file: "model_0113.onnx"
+mocap_file: "walk_data_all.csv"
+
+# env
+num_single_obs: 46
+frame_stack: 66
+num_actions: 12
+
+controller_period: 0.001
+gait_period_walk1: 1.0
+gait_period_walk2: 1.0
+gait_period_walk3: 0.9
+gait_period_walk4: 0.8
+gait_period_walk5: 0.6
+gait_period_terrain: 0.9
+gait_switch_vel_treshold1: 0.61
+gait_switch_vel_treshold2: 0.81
+gait_switch_vel_treshold3: 1.21
+gait_switch_vel_treshold4: 1.5
+gait_switch_yaw_vel_treshold: 0.5
+infer_period: 0.01
+enable_read_mocap: true
+mocap_non_zero_indices: [2, 3, 4, 8, 9, 10, 12, 13, 14, 15]
+stance_vel_treshold: 0.03
+
+cmd_limit_low: [-0.3, -0.25, -1.0] # [vx, vy, wz]
+cmd_limit_high: [1.2, 0.25, 1.0] # [vx, vy, wz]
+cmd_limit_low_slow: [-0.3, -0.0, -0.3] # [vx, vy, wz]
+cmd_limit_high_slow: [1.2, 0.0, 0.3] # [vx, vy, wz]
+cmd_limit_low_fast: [-0.3, -0.0, -0.3] # [vx, vy, wz]
+cmd_limit_high_fast: [1.2, 0.0, 0.3] # [vx, vy, wz]
+cmd_limit_low_terrain: [-0.3, -0.25, -0.5] # [vx, vy, wz]
+cmd_limit_high_terrain: [0.5, 0.25, 0.5] # [vx, vy, wz]
+alpha_cmd_vel: 0.002
+alpha_cmd_omega: 0.003
+
+ankle_pitch_compensate_switch_count: -20  # ankle pitch
+knee_compensate_switch_count: 20  # knee
+
+nav_zero_cmd_vel_treshold: 0.06
+alpha_cmd_vel_nav: 1.0 # 0.002
+alpha_cmd_omega_nav: 1.0 # 0.003
+
+# obs_scale
+lin_xvel_scale: 2.0
+lin_yvel_scale: 2.0
+ang_vel_scale: 2.0
+dof_pos_scale: 1.0
+dof_vel_scale: 0.05
+quat_scale: 1.0
+
+action_scale: 0.5
+
+clip_observations: 100.0
+clip_actions: 100.0
+
+des_cmd_ratio: 0.0
+
+ankle_roll_stance_filter_phase: 0.75
+ankle_roll_swing_filter_phase1: 0.8
+ankle_roll_swing_filter_phase2: 0.4
+
+walk_roll_min_limits: 0.06
+walk_pitch_min_limits: 0.075
+
+decay_vel_treshold: 0.1
+forward_ankle_pitch_torque_decay: 1.0 # 0.98
+forward_ankle_roll_torque_decay: 1.0 # 0.75
+turn_ankle_pitch_torque_decay: 1.0 # 0.75
+turn_ankle_roll_torque_decay: 1.0 # 0.98
+
+mc_zero_cmd_vel_count_treshold: 100
+phase_stop_head: 0.85
+phase_stop_tail: 0.90
+phase_offset: -0.1
+
+foot_ave_x_thres_low: -0.085
+foot_ave_x_thres_high: 0.035
+foot_delta_x_thres: 0.06
+foot_delta_y_thres_low: 0.23
+foot_delta_y_thres_high: 0.35
+
+stable_state_count_treshold: 40
+bad_state_count_treshold: 5
+
+policy_switch_filter_count: 500
+pd_switch_filter_count: 800
+
+#fall_check
+torque_lost_max_count: 3000
+foot_pos_treshold: [0.7, 0.65, 0.40]
+foot_rpy_treshold: [1.15, 1.4, 1.58]
+imu_rpy_treshold: [0.65, 0.7, 0]
+
+action_stance_to_swing_filter_alpha:
+  [
+    [1, 1, 1, 1, 1, 1],
+    [1, 1, 1, 1, 1, 1],
+    [1, 1, 1, 1, 1, 1, 1],
+    [1, 1, 1, 1, 1, 1, 1]
+  ]
+action_swing_to_stance_filter_alpha:
+  [
+    [1, 1, 1, 1, 1, 1],
+    [1, 1, 1, 1, 1, 1],
+    [1, 1, 1, 1, 1, 1, 1],
+    [1, 1, 1, 1, 1, 1, 1]
+  ]
+#policy_switch_filter_alpha:
+#  [
+#    [0.1, 0.1, 0.1, 0.1, 0.1, 0.02],
+#    [0.1, 0.1, 0.1, 0.1, 0.1, 0.02],
+#    [1, 1, 1, 1, 1, 1, 1],
+#    [1, 1, 1, 1, 1, 1, 1]
+#  ]
+
+# default_joint_angles:
+#   [
+#     [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+#     [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+#     [0.0, 1.31, 0.0, 0.0, 1.5707963, 0.0, 0.0],
+#     [0.0, -1.31, 0.0, 0.0, 1.5707963, 0.0, 0.0],
+#   ]
+default_joint_angles:
+  [
+    [0.0, 0.0, -0.115, 0.267, -0.152, 0.0],
+    [0.0, 0.0, -0.115, 0.267, -0.152, 0.0],
+    [0.0, 1.28, 0.0, 0.0, 1.5707963, 0.0, 0.0],
+    [0.0, -1.28, 0.0, 0.0, 1.5707963, 0.0, 0.0],
+  ]
+kp_limb:
+  [
+    [130, 130, 200, 220, 50, 50],
+    [130, 130, 200, 220, 50, 50],
+    [600, 600, 600, 600, 80, 200, 200],
+    [600, 600, 600, 600, 80, 200, 200],
+  ]
+kd_limb:
+  [
+    [5, 3, 6, 7, 1.5, 1.5],
+    [5, 3, 6, 7, 1.5, 1.5],
+    [50, 50, 50, 50, 5, 0.2, 0.2],
+    [50, 50, 50, 50, 5, 0.2, 0.2],
+  ]
+torques_limit:
+  [
+    [76.8, 76.8, 216.0, 216.0, 38.4, 38.4],
+    [76.8, 76.8, 216.0, 216.0, 38.4, 38.4],
+    # [76.8, 76.8, 216.0, 216.0, 48.0, 48.0],
+    # [76.8, 76.8, 216.0, 216.0, 48.0, 48.0],
+  ]
+obs_joint_vel_filter_alpha:
+  [
+    [1, 1, 1, 1, 1, 1],  # left leg  filter ankle roll
+    [1, 1, 1, 1, 1, 1],  # right leg
+    [1, 1, 1, 1, 1, 1, 1], # left arm
+    [1, 1, 1, 1, 1, 1, 1], # right arm
+  ]Common:
+  verbose: False
+  sub_frame_type: [0, 0, 1, 1] #0:leg 1:arm 2:wheel 3:waist
+  end_frame_name_in_urdf:
+    ['left_foot_site', 'right_foot_site', 'left_arm_end', 'right_arm_end']
+
+Actual:
+  active_joint_name: [
+      [
+        'idx01_left_hip_roll',
+        'idx02_left_hip_yaw',
+        'idx03_left_hip_pitch',
+        'idx04_left_tarsus',
+        'idx05_01_left_toe_motorA',
+        'idx06_01_left_toe_motorB'
+      ], #left leg
+
+      [
+        'idx07_right_hip_roll',
+        'idx08_right_hip_yaw',
+        'idx09_right_hip_pitch',
+        'idx10_right_tarsus',
+        'idx11_01_right_toe_motorA',
+        'idx12_01_right_toe_motorB'
+      ], #right leg
+
+      [
+        'idx13_left_arm_joint1',
+        'idx14_left_arm_joint2',
+        'idx15_left_arm_joint3',
+        'idx16_left_arm_joint4',
+        'idx17_left_arm_joint5',
+        'idx18_01_left_wrist_rod_A_joint',
+        'idx19_01_left_wrist_rod_B_joint'
+      ], #left arm
+
+      [
+        'idx20_right_arm_joint1',
+        'idx21_right_arm_joint2',
+        'idx22_right_arm_joint3',
+        'idx23_right_arm_joint4',
+        'idx24_right_arm_joint5',
+        'idx25_01_right_wrist_rod_A_joint',
+        'idx26_01_right_wrist_rod_B_joint'
+      ] #right arm
+    ]
+  active_joint_type: [
+      ['revolute', 'revolute', 'revolute', 'revolute', 'revolute', 'revolute'], #left leg
+      ['revolute', 'revolute', 'revolute', 'revolute', 'revolute', 'revolute'], #right leg
+      [
+        'revolute',
+        'revolute',
+        'revolute',
+        'revolute',
+        'revolute',
+        'prismatic',
+        'prismatic'
+      ], #left arm
+      [
+        'revolute',
+        'revolute',
+        'revolute',
+        'revolute',
+        'revolute',
+        'prismatic',
+        'prismatic'
+      ] #right arm
+    ]
+
+  passive_joint_name: [
+      ['idx05_left_toe_pitch', 'idx06_left_toe_roll'], #left foot
+      ['idx11_right_toe_pitch', 'idx12_right_toe_roll'], #right foot
+      ['idx18_left_arm_joint6', 'idx19_left_arm_joint7'],
+      ['idx25_right_arm_joint6', 'idx26_right_arm_joint7']
+    ]
+  passive_joint_type:
+    [
+      ['revolute', 'revolute'],
+      ['revolute', 'revolute'],
+      ['revolute', 'revolute'],
+      ['revolute', 'revolute']
+    ]
+
+Sensor:
+  joint_passive_sensor_name: [
+      ['idx05_left_toe_pitch', 'idx06_left_toe_roll'], #left foot
+      ['idx11_right_toe_pitch', 'idx12_right_toe_roll'], #right foot
+      ['idx18_left_arm_joint6', 'idx19_left_arm_joint7'], #left hand
+      ['idx25_right_arm_joint6', 'idx26_right_arm_joint7'] #right hand
+    ]
+  joint_passive_sensor_active_id: [
+      [4, 5], #left foot
+      [4, 5], #right foot
+      [5, 6], #left hand
+      [5, 6] #right hand
+    ]
+  contact_sensor_name: [
+      [
+        'foot_left_contact_toe_l',
+        'foot_left_contact_toe_r',
+        'foot_left_contact_heel_l',
+        'foot_left_contact_heel_r'
+      ], #left foot
+      [
+        'foot_right_contact_toe_l',
+        'foot_right_contact_toe_r',
+        'foot_right_contact_heel_l',
+        'foot_right_contact_heel_r'
+      ], #right foot
+      [], #left hand
+      [] #right hand
+    ]
+
+Logical:
+  joint_locked_name: [
+      [
+      ],
+      [
+      ],
+      [], #left arm
+
+      [] #right arm
+    ]
+  joint_locked_position: [[0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0], [], []]
+
+  end_frame_site_name_in_urdf: [
+      [
+        'left_foot_toe_left',
+        'left_foot_toe_right',
+        'left_foot_heel_left',
+        'left_foot_heel_right'
+      ], #left foot
+      [
+        'right_foot_toe_left',
+        'right_foot_toe_right',
+        'right_foot_heel_left',
+        'right_foot_heel_right'
+      ], #right foot
+      [], #left hand
+      [] #right hand
+    ]
+
+  end_frame_odometry_enable: [true, true, false, false]
+
+  serial_joint_name: [
+      [
+        'idx01_left_hip_roll',
+        'idx02_left_hip_yaw',
+        'idx03_left_hip_pitch',
+        'idx04_left_tarsus',
+        'idx05_left_toe_pitch',
+        'idx06_left_toe_roll'
+      ], #left leg
+
+      [
+        'idx07_right_hip_roll',
+        'idx08_right_hip_yaw',
+        'idx09_right_hip_pitch',
+        'idx10_right_tarsus',
+        'idx11_right_toe_pitch',
+        'idx12_right_toe_roll'
+      ], #right leg
+
+      [
+        'idx13_left_arm_joint1',
+        'idx14_left_arm_joint2',
+        'idx15_left_arm_joint3',
+        'idx16_left_arm_joint4',
+        'idx17_left_arm_joint5',
+        'idx18_left_arm_joint6',
+        'idx19_left_arm_joint7'
+      ], #left arm
+
+      [
+        'idx20_right_arm_joint1',
+        'idx21_right_arm_joint2',
+        'idx22_right_arm_joint3',
+        'idx23_right_arm_joint4',
+        'idx24_right_arm_joint5',
+        'idx25_right_arm_joint6',
+        'idx26_right_arm_joint7'
+      ] #right arm
+    ]
+
+  nominal_configuration:
+    [
+      [0.00473, 0.00473, -0.44587, 0.86904, -0.42318, -0.00669],
+      [-0.00473, -0.00473, -0.44587, 0.86904, -0.42318, 0.00669],
+      [-0.17115, 1.50084, 0, -0.87073, 1.5, 0, 0],
+      [-0.17115, -1.50084, 0, 0.87073, 1.5, 0, 0]
+    ]
+ankle_enable_analytical_solver: true                                            # 数值解: 0, 解析解: 1
+wrist_enable_analytical_solver: true                                            # 数值解: 0, 解析解: 1
+wrist_forward_kinematics_fit_order: 4                                           # 手腕推杆正向运动学多项式拟合阶数, 3阶就够了，4阶是为了速度项能更好的拟合，目前仅支持2, 3, 4阶, 默认4阶
+
+# 脚踝目前从位置速度到力矩映射均使用纯解析解, 不需要拟合
+ankle_motor1_direction: 1                                                       # 脚踝电机1方向, 1: 正向, -1: 反向
+ankle_motor2_direction: 1                                                       # 脚踝电机1方向, 1: 正向, -1: 反向
+
+ankle_pitch_direction: 1                                                        # 脚踝pitch方向, 1: 正向, -1: 反向
+ankle_roll_direction: 1                                                         # 脚踝roll方向, 1: 正向, -1: 反向
+
+ankle_d: 0.0315                                                                 # 脚踝两长拉杆垂直距离的一半
+ankle_l: 0.063                                                               # 脚踝电机输出面连接的两短拉杆长度
+ankle_h1: 0.239                                                                 # 脚踝左侧长拉杆长度
+ankle_h2: 0.145                                                                 # 脚踝右侧长拉杆长度
+ankle_actuator_pos_limit: 1                                                     # 脚踝电机位置限制, 单位: rad
+ankle_pitch_limit: 1                                                            # 脚踝pitch位置限制, 单位: rad
+ankle_roll_limit: 0.5                                                           # 脚踝roll位置限制, 单位: rad
+
+wrist_motor1_direction_r: 1                                                       # 手腕电机1方向, 1: 正向, -1: 反向
+wrist_motor2_direction_r: 1                                                       # 手腕电机1方向, 1: 正向, -1: 反向
+
+wrist_motor1_direction_l: -1                                                       # 手腕电机1方向, 1: 正向, -1: 反向
+wrist_motor2_direction_l: -1                                                       # 手腕电机1方向, 1: 正向, -1: 反向
+
+wrist_pitch_direction: 1                                                        # 手腕pitch方向, 1: 正向, -1: 反向
+wrist_roll_direction: -1                                                         # 手腕roll方向, 1: 正向, -1: 反向
+
+# 手腕逆运动学是精准的解析解，无需拟合，同时还考虑了推杆设计的1度的偏置
+wrist_h: 0.135015                                                               # 手腕推杆初始零位时两端长度
+wrist_actuator_pos_limit: 0.0115                                                # 手腕推杆位置限制, 单位: mm
+wrist_pitch_limit: 0.75                                                         # 脚踝pitch位置限制, 单位: rad
+wrist_roll_limit: 0.51                                                          # 脚踝roll位置限制, 单位: rad
+
+wrist_v1: [-0.01700008698023225, 0.023, -0.000014815]                           # 推杆活动末端球心在手腕关节anchor坐标系下的坐标
+wrist_v2: [-0.015, 0.023, -0.135]                                               # 推杆固定末端球心在手腕关节anchor坐标系下的坐标
+
+# 手腕推杆1正向运动学4阶多项式拟合系数
+wrist_t1_fit_4ord_coefficient: [-2.4869445764953637e-08, 21.651818906835192, -21.651818906263276, 11.946333285781957, -11.945400450032569, 3.860864101881689e-06, 13567.925678272077, -13567.925680547742, 5216.736708110097, -5216.73669463773, -48370.22468672817, 48365.81859575963, -78879.25207712076, -2.3046602153862494, 78879.21133127026]
+# 手腕推杆2正向运动学4阶多项式拟合系数
+wrist_t2_fit_4ord_coefficient: [0.0008347993457664184, 29.27691952814518, 29.276919532147414, 8.638872954825526, 8.638873461909057, 15.332188848648531, 5686.947458406491, 5686.947412660758, 15991.473661972905, 15991.473662894801, -90585.10929105195, -90585.11337076715, -32666.718154885693, -21214.755693239782, -32666.720378345028]
+
+# 手腕推杆1正向运动学3阶多项式拟合系数
+wrist_t1_fit_3ord_coefficient: [-9.487201138778078e-08, 21.65181890853488, -21.651818907877566, 5.964638473139862, -5.963233481712875, -5.197455758438143e-05, 13567.925651520169, -13567.925667159481, 5216.73671038509, -5216.736700849448, 0, 0, 0, 0, 0]
+# 手腕推杆2正向运动学3阶多项式拟合系数
+wrist_t2_fit_3ord_coefficient: [0.0012071689049328882, 29.276919532935246, 29.276919533881713, -3.584612606599647, -3.5846104061442357, 9.67608635834812, 5686.947403298383, 5686.94739224291, 15991.473662671304, 15991.473662497334, 0, 0, 0, 0, 0]
+
+# 手腕推杆1正向运动学2阶多项式拟合系数
+wrist_t1_fit_2ord_coefficient: [1.1415953737881068e-09, 22.577374743767834, -22.577374927283582, 5.950750314843601, -5.950863667953026, 8.800331436475961e-05, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+# 手腕推杆2正向运动学2阶多项式拟合系数
+wrist_t2_fit_2ord_coefficient: [0.001208882184159085, 30.54101711355852, 30.541017113829458, -3.61213981056512, -3.6121432986845385, 9.65985740284685, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+-rwxr-xr-x 1 agi agi 200M May 27 19:45 /agibot/software/v0/bin/motion_control
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/object_infos/scene_anodization.urdf
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/object_infos/scene_cnc.urdf
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/force_control_params/model_dynamics.urdf
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_t2d0_flagship/object_infos/scene_anodization.urdf
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_t2d0_flagship/object_infos/scene_cnc.urdf
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_t2d0_flagship/force_control_params/model_dynamics.urdf

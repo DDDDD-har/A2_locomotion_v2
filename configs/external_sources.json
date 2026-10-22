@@ -1,0 +1,23 @@
+{
+  "legacy": {
+    "path": "/home/dan/simulation/Robot_sim/A2_0724_latest",
+    "head": "b3294084a7d87e332036fa65874d6745fae51c86",
+    "dirty": true,
+    "status_entry_count": 1756,
+    "note": "HEAD alone does not snapshot working tree; selected files hashed separately."
+  },
+  "unitree_reference": {
+    "path": "/home/dan/simulation/unitree_rl_lab",
+    "head": "4960b84732b0c2ec593dccbfe963fda1bcd7b1e3",
+    "dirty": true,
+    "status_entry_count": 22,
+    "note": "HEAD alone does not snapshot working tree; selected files hashed separately."
+  },
+  "official_deploy": {
+    "path": "/home/dan/simulation/rl_deploy",
+    "head": "2f6f2f4d2a7058e527e15882fa32539baafa13a5",
+    "dirty": true,
+    "status_entry_count": 5,
+    "note": "HEAD alone does not snapshot working tree; selected files hashed separately."
+  }
+}

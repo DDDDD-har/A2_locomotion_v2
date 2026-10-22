@@ -1,0 +1,557 @@
+repo_list:
+  a2_mcu_rollback_zip:
+    http_file:
+      sha256: 95ac930d294820b81837a73dd050b55ef5d61ae1190eadabab3b7f9d7c480500
+      url: https://file.agibot.com/ota_test/mcu/a2_mcu_xml_ota_0_8_45.zip
+  a2_mcu_upgrade_zip:
+    http_file:
+      sha256: 178f23c3723172f047c74fe4cbc85a1c5d700d7873b47666a1d0c47ace0339e1
+      url: https://file.agibot.com/ota_test/mcu/a2_mcu_xml_ota_0_8_46.zip
+  a2w_mcu_rollback_zip:
+    http_file:
+      sha256: eeadbf0837d507a4374385530db1ab49d5fc6e6af19e32bf2c23b3e98b82d659
+      url: https://file.agibot.com/ota_test/mcu_xml_ota_04045-fix2.zip
+  a2w_mcu_upgrade_zip:
+    http_file:
+      sha256: 3cb14cc55d6eca31c9780f44c71dc531e1d6430cccbf760ea6bb90f79bedf2c8
+      url: https://file.agibot.com/ota_test/mcu_xml_ota_04051_fix2.zip
+  aim_master_face_zip:
+    http_file:
+      sha256: 574cb5639bfaecae5c2428b8a8fdea03e3646dfa63bdb504f893dc5bc18fe3aa
+      url: https://file.agibot.com/aim-master/2.0.20/a2f/aim-master-face_linux_arm64_2.0.20.260317.zip
+  aim_master_lite_zip:
+    http_file:
+      sha256: dc8b15a43005e8e8f13e29215cc2d44376169aef1ad8fa619c209e2e7f006e42
+      url: https://file.agibot.com/aim-master/0.8.3/lite/aim-master-lite_linux_amd64_0.8.3.250530.zip
+  aim_omp_protocol:
+    git:
+      commit: 679900eb9ab20ecd2bc9f91c9e802d9b8cf00188
+      remote: git@code.agibot.com:agibot_aima/aim_omp_protocol.git
+      shallow_since: 1773630753 +0800
+  aima_mock_module:
+    git:
+      commit: 5dc8763d0c409bfd7f1a055330fe011d888d5d4d
+      remote: git@code.agibot.com:agibot_aima/aima_mock_module.git
+      shallow_since: 1772242527 +0800
+  aima_protocol:
+    git:
+      commit: c4d928eda7c46ca0405cea4a49208ae3b1b841a0
+      remote: git@code.agibot.com:agibot_aima/aima_protocol.git
+      shallow_since: 1779268850 +0800
+  aima_sensor:
+    git:
+      commit: b56bfc0e6836bf519f1d3791ef4d4156a4094a23
+      remote: git@code.agibot.com:agibot_aima/aima_sensor.git
+      shallow_since: 1779088203 +0800
+  aima_sm:
+    git:
+      commit: 3a39f164af0cecadf40a0c8911cf7d29ce643816
+      remote: git@code.agibot.com:agibot_aima/aima_sm.git
+      shallow_since: 1778318096 +0800
+  aima_task_sdk:
+    git:
+      commit: 8409425f4f92184ecabc4c79b710e3700f3b6824
+      remote: git@code.agibot.com:agibot_aima/aima_task_sdk.git
+      shallow_since: 1772702142 +0800
+  aimrt:
+    git:
+      commit: fd639082584d3ca579382a8329653d536a7b19f7
+      remote: git@code.agibot.com:agibot_aima/aimrt.git
+      shallow_since: 1773301707 +0800
+  aimrt_agent:
+    git:
+      commit: 6ad42a222c2e2ede685f132bc5ea2d037fa73190
+      remote: git@code.agibot.com:agibot_aima/aimrt_agent.git
+      shallow_since: 1779881599 +0800
+  aimrt_calibration:
+    git:
+      commit: b90d1edf590bc6ff77dfe75e42512f5f11430a02
+      remote: git@code.agibot.com:agibot_aima/aimrt_calibration.git
+      shallow_since: 1772242524 +0800
+  aimrt_calibration_a2:
+    git:
+      commit: 48d8d4664138262b3da0973915947c8adbe6d705
+      remote: git@code.agibot.com:agibot_aima/aimrt_calibration_a2.git
+      shallow_since: 1773726410 +0800
+  aimrt_comm:
+    git:
+      commit: 23d72118a6adb53dfb569c3215f0ff939c98a34e
+      remote: git@code.agibot.com:agibot_aima/aimrt_comm.git
+      shallow_since: 1776313160 +0800
+  aimrt_data_collector:
+    git:
+      commit: a37e74dbec8df4d29253a55524a246038227f897
+      remote: git@code.agibot.com:agibot_aima/aimrt_data_collector.git
+      shallow_since: 1779788665 +0800
+  aimrt_data_proxy:
+    git:
+      commit: ae51d2cb555c51de76d79e91eb9ec1f6d3c90c3b
+      remote: git@code.agibot.com:agibot_aima/aimrt_data_proxy.git
+      shallow_since: 1772242524 +0800
+  aimrt_embodied_agent:
+    git:
+      commit: f2af603adb6c2b91f0ccca6ec8eeac6d80e723db
+      remote: git@code.agibot.com:agibot_aima/aimrt_embodied_agent.git
+      shallow_since: 1772259113 +0800
+  aimrt_gateway:
+    git:
+      commit: 9c538c27ea1a6e6f8204c6971aeb9b4bc1a1e347
+      remote: git@code.agibot.com:agibot_aima/aimrt_gateway.git
+      shallow_since: 1776313160 +0800
+  aimrt_hal:
+    git:
+      commit: a91460b99e49825730a05e036c5cab0562987606
+      remote: git@code.agibot.com:agibot_aima/aimrt_hal.git
+      shallow_since: 1777539881 +0800
+  aimrt_health_diag:
+    git:
+      commit: 7d2147e709effb2c914b43bed71c8f06e709cde1
+      remote: git@code.agibot.com:agibot_aima/aimrt_health_diag.git
+      shallow_since: 1772242497 +0800
+  aimrt_health_monitor:
+    git:
+      commit: fcc80d4c4dbbc7587cb702f33edb2731dea195c7
+      remote: git@code.agibot.com:agibot_aima/aimrt_health_monitor.git
+      shallow_since: 1776217410 +0800
+  aimrt_housekeeper:
+    git:
+      commit: 81b636f8e95347315fea45148ed0e54dcde1c664
+      remote: git@code.agibot.com:agibot_aima/aimrt_housekeeper.git
+      shallow_since: 1772450742 +0800
+  aimrt_iflytek:
+    git:
+      commit: cf650c6d7ae215259d03204158cc26ec4e57b1d5
+      remote: git@code.agibot.com:agibot_aima/aimrt_iflytek.git
+      shallow_since: 1772242514 +0800
+  aimrt_interaction:
+    git:
+      commit: 96bbdf89af63ae913a78954623ce672d5d3c7200
+      remote: git@code.agibot.com:agibot_aima/aimrt_interaction.git
+      shallow_since: 1772242499 +0800
+  aimrt_manipulator:
+    git:
+      commit: ff48be2fce21b659747f918b867d6d1b5dd3b4e4
+      remote: git@code.agibot.com:agibot_aima/aimrt_manipulator.git
+      shallow_since: 1772242519 +0800
+  aimrt_map_manager:
+    git:
+      commit: 2d8ccde4c9967487fd5cacce54065b5200a437d7
+      remote: git@code.agibot.com:agibot_aima/aimrt_map_manager.git
+      shallow_since: 1776841430 +0800
+  aimrt_motion_control:
+    git:
+      commit: fdf8bf161a3d41f471ac5466739610cdf53e4d3c
+      remote: git@code.agibot.com:agibot_aima/aimrt_motion_control.git
+      shallow_since: 1776855161 +0800
+  aimrt_motion_control_a2w:
+    git:
+      commit: 4e36869f8d7ed8a55c7250a8906ce33f54a88e04
+      remote: git@code.agibot.com:agibot_aima/aimrt_motion_control_a2w.git
+      shallow_since: 1772242503 +0800
+  aimrt_motion_player:
+    git:
+      commit: 2e10432f47cbe7160b593cd1eb326f295b87ad26
+      remote: git@code.agibot.com:agibot_aima/aimrt_motion_player.git
+      shallow_since: 1778469630 +0800
+  aimrt_ota:
+    git:
+      commit: 5c3e025d1c52ca3f2b91fcca7bf8afc7639cee80
+      remote: git@code.agibot.com:agibot_aima/aimrt_ota.git
+      shallow_since: 1776861343 +0800
+  aimrt_perception_a2:
+    git:
+      commit: 34f74e95d2d7d9cf4be2c0e61c3c08cf7fe00a20
+      remote: git@code.agibot.com:agibot_aima/aimrt_perception_a2.git
+      shallow_since: 1777291818 +0800
+  aimrt_perception_a2w:
+    git:
+      commit: ad44a6096a614dc4c5daf22172aded32a194a9b4
+      remote: git@code.agibot.com:agibot_aima/aimrt_perception_a2w.git
+      shallow_since: 1772242506 +0800
+  aimrt_pnc:
+    git:
+      commit: d6a554aaa504c9e33208e9778d597738bc48b186
+      remote: git@code.agibot.com:agibot_aima/aimrt_pnc.git
+      shallow_since: 1779348670 +0800
+  aimrt_pnc_arm:
+    git:
+      commit: 7640546a5d8efe7cd7464a09c721aeae6889e103
+      remote: git@code.agibot.com:agibot_aima/aimrt_pnc_arm.git
+      shallow_since: 1774324774 +0800
+  aimrt_process_manager:
+    git:
+      commit: eb652bb49ae8c6351e30254e925ee327cde2af42
+      remote: git@code.agibot.com:agibot_aima/aimrt_process_manager.git
+      shallow_since: 1776313160 +0800
+  aimrt_rc:
+    git:
+      commit: d5df92d4bad5d817790fd9188698c55ec2cc1408
+      remote: git@code.agibot.com:agibot_aima/aimrt_rc.git
+      shallow_since: 1772242508 +0800
+  aimrt_resource_manager:
+    git:
+      commit: 4d14dcabb4c0b34edb5bad38121414701a318d41
+      remote: git@code.agibot.com:agibot_aima/aimrt_resource_manager.git
+      shallow_since: 1779706656 +0800
+  aimrt_setting:
+    git:
+      commit: e65dc5acf9d96e5322adc788b73a149cad90da80
+      remote: git@code.agibot.com:agibot_aima/aimrt_setting.git
+      shallow_since: 1776085128 +0800
+  aimrt_skillpilot:
+    git:
+      commit: eb7ffab4cf73bf6f88554bd643de3352e4b31320
+      remote: git@code.agibot.com:agibot_aima/aimrt_skillpilot.git
+      shallow_since: 1778298364 +0800
+  aimrt_slam_a2:
+    git:
+      commit: 75b545819789b586bdee931e74c6453769302b2e
+      remote: git@code.agibot.com:agibot_aima/aimrt_slam_a2.git
+      shallow_since: 1778161813 +0800
+  aimrt_slam_a2w:
+    git:
+      commit: 12ff3e69683e60aa61cd4183237a9fc7fea1efe1
+      remote: git@code.agibot.com:agibot_aima/aimrt_slam_a2w.git
+      shallow_since: 1772242510 +0800
+  aimrt_slam_vieo:
+    git:
+      commit: 2d1018745aa5685d1aa0d1f4a4aa14a15135fe94
+      remote: git@code.agibot.com:agibot_aima/aimrt_slam_vieo.git
+      shallow_since: 1772242517 +0800
+  aimrt_task_engine:
+    git:
+      commit: e53b109184267a926506eb93e6bff3813e0c4c26
+      remote: git@code.agibot.com:agibot_aima/aimrt_task_engine.git
+      shallow_since: 1772242510 +0800
+  aimrt_tf:
+    git:
+      commit: b9ac6081475b6ea3c923931a4b94daeae3941002
+      remote: git@code.agibot.com:agibot_aima/aimrt_tf.git
+      shallow_since: 1772242493 +0800
+  aimrt_viz:
+    git:
+      commit: 9807915065cd6621d009f761ab278dbdbb833a5d
+      remote: git@code.agibot.com:agibot_aima/aimrt_viz.git
+      shallow_since: 1772242521 +0800
+  aimrte_hal:
+    git:
+      commit: fb4f34fe3913fe22cf99d4a4e28578bf87766d7d
+      remote: git@code.agibot.com:agibot_aima/aimrte_hal.git
+      shallow_since: 1772242512 +0800
+  aimrte_jaka3:
+    git:
+      commit: 425102184697cf12c045d75aeea497ffad94868f
+      remote: git@code.agibot.com:agibot_aima/hal/aimrte_jaka3.git
+      shallow_since: 1772242513 +0800
+  ax_webrtc_app_zip:
+    http_file:
+      sha256: ea89ce7fc731168bd4879d66df27a035f38ff49492ca111be77b9e28643a9e7b
+      url: https://file.agibot.com/ci_cd/artifacts/agibot_aima/ax_webrtc_app/release-v1.2.0-rc3/ax_webrtc_app-aarch64-aa5b4ce2-artifacts.zip
+  deploy_perception:
+    git:
+      commit: d9e17adcc5cd7ec5235e96c8e00802d4139cbc83
+      remote: git@code.agibot.com:agibot_aima/deploy_perception.git
+      shallow_since: 1772242515 +0800
+  deploy_trt_plugin:
+    git:
+      commit: b3e05e147f19fa3f1204533f6f437431cd604687
+      remote: git@code.agibot.com:agibot_aima/deploy_trt_plugin.git
+      shallow_since: 1772242516 +0800
+  elink_tool_zip:
+    http_file:
+      sha256: e4a9296700b3ff854487d612c596f101b32e5e297bf41a5b18cde4b03c6dffff
+      url: https://artifactory.infra.agibot.com:443/artifactory/third_party-local/elink/elink_tool/elink_tool.zip
+  hal_audio:
+    git:
+      commit: 38e2be7344f67da1770470657d0cad2610305606
+      remote: git@code.agibot.com:agibot_aima/hal_audio.git
+      shallow_since: 1772242525 +0800
+  health_diag_generation:
+    git:
+      commit: beeae9e5208c322d782d0f85da3b2f132b6cdd4f
+      remote: git@code.agibot.com:agibot_aima/health_diag_generation.git
+      shallow_since: 1778210116 +0800
+  iflytek_avvtn_multi_sdk:
+    git:
+      commit: e80ba7fb182cfd1221780dfd2785386710198130
+      remote: git@code.agibot.com:agibot_aima/iflytek_avvtn_multi_sdk.git
+      shallow_since: 1779798356 +0800
+  iflytek_software_zip:
+    http_file:
+      sha256: 7a1c4def092e902441dac2bc46863383b3e5de30fc2c42549ddb1f8a72ab4490
+      url: https://file.agibot.com/interaction/iflytek_software_release1.3.zip
+  interaction_rc_zip_orin_aarch64:
+    http_file:
+      sha256: 9dee707e56ebc94bc22cbbe2d71f5f7445d40aa47ca776b710b67063c4c2d594
+      url: https://file.agibot.com/ci_cd/artifacts/agibot_aima/interaction_resources/release-v2.1.0-rc8/interaction_resources-aarch64-d5602fc6-artifacts.zip
+  interaction_rc_zip_x86_64:
+    http_file:
+      sha256: 6ac7f65915b565ce682d48453b07faa3fe917a14b11ffc21e41b916bf7d498a9
+      url: https://file.agibot.com/ci_cd/artifacts/agibot_aima/interaction_resources/release-v2.1.0-rc8/interaction_resources-x86_64-d5602fc6-artifacts.zip
+  mcu_elink_tz_trdc_002_zip:
+    http_file:
+      sha256: 84d2caedc9d6fcea8226b38dbd52a523ab45c95729b7d1b698c22ae86536db65
+      url: https://file.agibot.com/ota_test/mcu/elink_0_1_1.zip
+  mcu_elink_zip:
+    http_file:
+      sha256: 84d2caedc9d6fcea8226b38dbd52a523ab45c95729b7d1b698c22ae86536db65
+      url: https://file.agibot.com/ota_test/mcu/elink_0_1_1.zip
+  mcu_rollback_tz_trdc_002_zip:
+    http_file:
+      sha256: 95ac930d294820b81837a73dd050b55ef5d61ae1190eadabab3b7f9d7c480500
+      url: https://file.agibot.com/ota_test/mcu/a2_mcu_xml_ota_0_8_45.zip
+  mcu_upgrade_tz_trdc_002_zip:
+    http_file:
+      sha256: 178f23c3723172f047c74fe4cbc85a1c5d700d7873b47666a1d0c47ace0339e1
+      url: https://file.agibot.com/ota_test/mcu/a2_mcu_xml_ota_0_8_46.zip
+  motion_control_third_party:
+    git:
+      commit: 1c7d4b23fc2d44ad332f68a8a459bc5e40a3c721
+      remote: git@code.agibot.com:agibot_aima/motion_control_third_party.git
+      shallow_since: 1772242518 +0800
+  motion_streamer:
+    git:
+      commit: 6ca893c1a0f267b527781578bf733870ac032152
+      remote: git@code.agibot.com:agibot_aima/motion_streamer.git
+      shallow_since: 1779672527 +0800
+  opencv_diff_zip:
+    http_file:
+      sha256: 21ee626e0902c7d337a3cdf2ff6c65a4a409fac7f0784f95f76a86277fe64141
+      url: https://artifactory.infra.agibot.com/artifactory/third_party-local/opencv_diff/0.0.1/opencv_diff_v0.0.1.zip
+  robot_param_manager_zip:
+    http_file:
+      downloaded_file_path: robot_param_manager_v0.0.50.zip
+      sha256: 8f8c2b4ea979eaad49216065256ae4fb6a084672d886de60280281b35c645784
+      url: https://file.agibot.com/agibot/param/robot_param_manager_v0.0.50.zip
+  rtc_signaling_zip:
+    http_file:
+      sha256: e814b62b6e94110cdc07da298907a0cab5c159ccdea52c3981827a2c59d50c9f
+      url: https://file.agibot.com/ci_cd/artifacts/agibot_aima/rtc-signaling/release-v1.2.0-rc1/rtc-signaling-aarch64-1f0d3e05-artifacts.zip
+pipeline_link: https://code.agibot.com/agibot_aima/integration/-/pipelines/378393
+protobuf_version: '30.0'
+ros2_version: release-humble-20241205
+version: A2_ULTRA-v2.1.9-0-g838be97a5-2605271938
+   2899 ./aimrte-tool-record_playback --cfg_file_path ../config/record_playback/record_playback_config.yaml
+   2902 sudo -u #1001 -g #1001 --preserve-env=ROS_LOCALHOST_ONLY ROS_DOMAIN_ID LOG_PATH LD_LIBRARY_PATH DISABLE_MQTT_NGINX AGIBOT_ADU_TYPE AGIBOT_ENABLE_LOG_CONTROL AGIBOT_ENABLE_MONITOR AGIBOT_ENABLE_TRACE AGIBOT_ENABLE_VIZ AGIBOT_FEATURE_HDS_NEW_BACKEND AGIBOT_FEATURE_HEARTBEAT_INFO AGIBOT_FEATURE_HEARTBEAT_NEW_BACKEND AGIBOT_FEATURE_LOG_PATTERN AGIBOT_FEATURE_LOG_SYNC_INTERVAL AGIBOT_FEATURE_ROS2_CHANNEL_QOS AGIBOT_GATEWAY_IP AGIBOT_LOCAL_HOST_IP AGIBOT_LOCAL_HOST_NAME AGIBOT_LOG_PATH_ENABLE AGIBOT_MASTER_IP AGIBOT_NEIGHBOR_HOST_IP AGIBOT_NEIGHBOR_HOST_NAME AGIBOT_ROBOT_BODY_URDF_DIR AGIBOT_ROBOT_BODY_URDF_FILE_PATH AGIBOT_ROBOT_FORM AGIBOT_ROBOT_MODEL AGIBOT_SOC_SIZE AGIBOT_TOOLS_HOME_PATH AGIBOT_TOOL_ID AGIBOT_USER_GID AGIBOT_USER_ID AIMRTE_HEARTBEAT_INTERVAL AIMRTE_MINIDUMP_ENABLED AIMRTE_MINIDUMP_ENABLE_ROTATION AIMRTE_MINIDUMP_MAX_DUMP_COUNT AIMRTE_MINIDUMP_MAX_DUMP_SIZE_KB AMENT_PREFIX_PATH DATA_PROXY_IP EM_APP_NAME FASTRTPS_DEFAULT_PROFILES_FILE FASTRTPS_LOG_FILE_DIRECTORY FASTRTPS_LOG_VERBOSITY HDS_MONITOR_IP LOG_PATH MC_IP MQTT_BROKER_IP NET_IF_ETHERCAT NET_IF_ETHERCAT2 NET_IF_WIFI OMP_BROKER_IP PNC_IP RECORD_BAG_IP ROS_DOMAIN_ID ROS_LOCALHOST_ONLY ROS_LOG_DIR XDG_RUNTIME_DIR /agibot/software/v0/scripts/motion_player/start_motion_player.sh
+   2903 /bin/bash /agibot/software/v0/scripts/motion_player/start_motion_player.sh
+   2912 ./aimrt_main --cfg_file_path=../config/motion_player/em_motion_player_t2d0_cfg.yaml
+   3326 ./aimrt_main_hal --cfg_file_path=../config/hal_ethercat/hal_ethercat_p1d2_flagship_cfg.yaml
+   4769 sudo -u #1001 -g #1001 --preserve-env=ROS_LOCALHOST_ONLY ROS_DOMAIN_ID LOG_PATH LD_LIBRARY_PATH DISABLE_MQTT_NGINX AGIBOT_ADU_TYPE AGIBOT_ENABLE_LOG_CONTROL AGIBOT_ENABLE_MONITOR AGIBOT_ENABLE_TRACE AGIBOT_ENABLE_VIZ AGIBOT_FEATURE_HDS_NEW_BACKEND AGIBOT_FEATURE_HEARTBEAT_INFO AGIBOT_FEATURE_HEARTBEAT_NEW_BACKEND AGIBOT_FEATURE_LOG_PATTERN AGIBOT_FEATURE_LOG_SYNC_INTERVAL AGIBOT_FEATURE_ROS2_CHANNEL_QOS AGIBOT_GATEWAY_IP AGIBOT_LOCAL_HOST_IP AGIBOT_LOCAL_HOST_NAME AGIBOT_LOG_PATH_ENABLE AGIBOT_MASTER_IP AGIBOT_NEIGHBOR_HOST_IP AGIBOT_NEIGHBOR_HOST_NAME AGIBOT_ROBOT_BODY_URDF_DIR AGIBOT_ROBOT_BODY_URDF_FILE_PATH AGIBOT_ROBOT_FORM AGIBOT_ROBOT_MODEL AGIBOT_SOC_SIZE AGIBOT_TOOLS_HOME_PATH AGIBOT_TOOL_ID AGIBOT_USER_GID AGIBOT_USER_ID AIMRTE_HEARTBEAT_INTERVAL AIMRTE_MINIDUMP_ENABLED AIMRTE_MINIDUMP_ENABLE_ROTATION AIMRTE_MINIDUMP_MAX_DUMP_COUNT AIMRTE_MINIDUMP_MAX_DUMP_SIZE_KB AMENT_PREFIX_PATH DATA_PROXY_IP EM_APP_NAME FASTRTPS_DEFAULT_PROFILES_FILE FASTRTPS_LOG_FILE_DIRECTORY FASTRTPS_LOG_VERBOSITY HDS_MONITOR_IP LOG_PATH MC_IP MQTT_BROKER_IP NET_IF_ETHERCAT NET_IF_ETHERCAT2 NET_IF_WIFI OMP_BROKER_IP PNC_IP RECORD_BAG_IP ROS_DOMAIN_ID ROS_LOCALHOST_ONLY ROS_LOG_DIR XDG_RUNTIME_DIR /agibot/software/v0/scripts/motion_control/start_motion_control.sh
+   4770 /bin/bash /agibot/software/v0/scripts/motion_control/start_motion_control.sh
+   4784 ./motion_control --cfg_file_path=../config/motion_control/configuration/robot/raise_a2_p1d2_flagship/aimrt/real_robot.yaml
+   4995 ./pnc_arm --cfg_file_path=../config/pnc_arm/configuration/robot/raise_a2_p1d2_flagship/aimrt/real_robot.yaml
+ 108380 bash -c cat /agibot/software/v0/metadata.yaml; ps -eo pid,args | grep -E "motion_control|aimrt|motion_player"; find /agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship -maxdepth 3 -type f | grep -v onnx; find /agibot/software/v0 -maxdepth 5 -type f \( -name "*controller*.so" -o -name "*.cpp" -o -name "*.urdf" -o -name "*motion*" \) | head -100
+ 108383 grep -E motion_control|aimrt|motion_player
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/arm_follow_error/real_robot.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/ruckig_smoothing_map/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/torque_mapping/real_robot.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/torque_mapping/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/arm_trajectory/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/convex_mpc/real_robot.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/convex_mpc/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/learning_controller_wbc/models/total_action.csv
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/learning_controller_wbc/models/walk_data_with_angle_pitch_dof_pos.csv
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/learning_controller_wbc/models/walk_data_all.csv
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/learning_controller_wbc/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/fallback/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/nmpc_swing/real_robot.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/nmpc_swing/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/nmpc_swing/simulation_ref.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/arm_pointplaner/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/locomotion_arm_swing/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/fusion/real_robot.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/fusion/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/common/real_robot.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/common/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/wbc/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/locomotion/mode.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/locomotion/real_robot.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/locomotion/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/locomotion/real_robot_dcm.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/mobile_platform_sit_down/real_robot.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/mobile_platform_sit_down/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/stand_up_controller_power_off/models/sssg_data_1121_extended_modify_processed.csv
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/stand_up_controller_power_off/models/data_1(5)_new(1)_extended_processed.csv
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/stand_up_controller_power_off/models/sssg_data_feet_0.28_b_extended_modify_processed.csv
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/stand_up_controller_power_off/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/stand_up_controller_power_off/default.yaml.txt
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/security_guard/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/learning_controller_wbc2/models/total_action.csv
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/learning_controller_wbc2/models/walk_data_with_angle_pitch_dof_pos.csv
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/learning_controller_wbc2/models/walk_data_all.csv
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/learning_controller_wbc2/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/simple_wbc/simulation_dcm.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/simple_wbc/mode.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/simple_wbc/real_robot.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/simple_wbc/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/simple_wbc/real_robot_dcm.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/weighted_wbc/mode.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/weighted_wbc/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/arm_dob_param/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/arm_track_motion/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/arm_nmpc/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/arm_nmpc/taskA2DualArm.info
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/arm_nmpc/taskA2HalfActuatedFloating.info
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/stand_up_controller_prep_power_off/real_robot.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/stand_up_controller_prep_power_off/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/stand_up_controller_prep_power_off/real_robot.yaml.bak
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/mobile_platform_stand_up/real_robot.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/mobile_platform_stand_up/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/mobile_platform_stand_up/mobile_platform_joint_traj_1kHz_v2.csv
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/arm_motion/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/odometry/real_robot.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/odometry/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/ros_node_setting/real_robot.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/ros_node_setting/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/ros_node_setting/530.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/action_setting/real_robot.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/joint_test/real_robot.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/joint_test/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/plane_decomposition/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/nmpc/mpc/loopshaping.info
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/nmpc/mpc/loopshaping.info.enc
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/nmpc/mpc/task_humanoid.info
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/nmpc/mpc/task_humanoid.info.enc
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/nmpc/mpc/task.info
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/nmpc/mpc/task.info.enc
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/nmpc/command/reference_humanoid.info
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/nmpc/command/gait.info.enc
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/nmpc/command/reference.info.enc
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/nmpc/command/walking.txt
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/nmpc/command/reference.info
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/nmpc/command/reference_humanoid.info.enc
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/nmpc/command/gait.info
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/0_system/model.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/0_system/mode.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/0_system/robot.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/0_system/encrypted.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/object_infos/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/object_infos/scene_anodization.urdf
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/object_infos/scene_cnc.urdf
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/system_tool_config/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/sit_down_controller_power_off/models/Unstable_10deg_0.5s_extended_processed.csv
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/sit_down_controller_power_off/models/sit_trajectory_0.5s_new(1)_processed.csv
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/sit_down_controller_power_off/models/sit_down_data_0910_0.5s_new(1)_extended_processed.csv
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/sit_down_controller_power_off/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/sit_down_controller_power_off/default.yaml.bak
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/model_group/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/sit_down_controller/models/Unstable_10deg_0.5s_extended_processed.csv
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/sit_down_controller/models/sit_trajectory_0.5s_new(1)_processed.csv
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/sit_down_controller/models/sit_down_data_0910_0.5s_new(1)_extended_processed.csv
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/sit_down_controller/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/sit_down_controller/default.yaml.bak
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/closed_ankle_wrist/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/stand/real_robot.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/stand/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/stand/real_robot_dcm.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/model_info/real_robot.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/model_info/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/arm_swing/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/interaction_motion_params/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/arm_dynamic/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/joint_limits/simulation.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/joint_limits/real_robot.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/sit_down_passive_power_off/real_robot.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/service_whitelisting/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/hand_setting/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/aimrt/real_robot.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/aimrt/real_robot.yaml.dump
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/odometry_inekf/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/sit_stand/real_robot.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/sit_stand/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/sit_stand/real_robot_dcm.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/butterworth_map/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/arm_motion_gpt_filter/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/collision_safety/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/preset_motion/greet_left.csv
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/force_control_params/model_dynamics.urdf
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/force_control_params/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/centroidal_mpc/real_robot.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/centroidal_mpc/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/stand_up_controller/models/raise_only_extended_processed.csv
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/stand_up_controller/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/stand_up_controller/default.yaml.txt
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/base_limit/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/single_leg_test/real_robot.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/single_leg_test/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/wbc_controller/real_robot.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/wbc_controller/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/lift_protection/simulation.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/lift_protection/real_robot.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/ik/real_robot.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/ik/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/learning_controller/models/walk_data_with_angle_pitch_dof_pos.csv
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/learning_controller/models/policy_1.pt
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/learning_controller/models/walk_data_all.csv
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/learning_controller/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/motion_planner/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/pd_stand/real_robot.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/pd_stand/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/arm_ik/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/pnc_arm_setting/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/learning_controller_dance/obs2.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/learning_controller_dance/models/juexingshifen.csv
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/learning_controller_dance/models/260108_shuqingwu_3.csv
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/learning_controller_dance/models/1_15kaitouxingli_6s.csv
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/learning_controller_dance/models/2xiemujugongdi.csv
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/learning_controller_dance/models/260108_shuqingwu_2_关12356.csv
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/learning_controller_dance/models/jiasushike.csv
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/learning_controller_dance/models/260105_smoothed_shuqingwu.csv
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/learning_controller_dance/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/learning_controller_dance/obs3.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/learning_controller_dance/obs1.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/action_manager/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/model_instance_info/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/instant_qp/mode.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/instant_qp/real_robot.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/instant_qp/default.yaml
+/agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/instant_qp/real_robot_dcm.yaml
+/agibot/software/v0/scripts/motion_streamer/motion_control_service.py
+/agibot/software/v0/scripts/motion_streamer/start_motion_streamer_t2d0_io_mocap.sh
+/agibot/software/v0/scripts/motion_streamer/send_motion_id.sh
+/agibot/software/v0/scripts/motion_streamer/debug_motion_streamer.sh
+/agibot/software/v0/scripts/motion_streamer/start_motion_streamer.sh
+/agibot/software/v0/scripts/motion_streamer/start_motion_streamer_t2d0_vr.sh
+/agibot/software/v0/scripts/motion_streamer/replay_last_record_motion.sh
+/agibot/software/v0/scripts/motion_player/send_motion_id.sh
+/agibot/software/v0/scripts/motion_player/start_motion_player.sh
+/agibot/software/v0/scripts/motion_player/get_motion_status.sh
+/agibot/software/v0/scripts/motion_control/start_motion_control.sh
+/agibot/software/v0/migration/data_module_migration/replace_data/aimrt_motion_player_a2_t2d0_cfg.yaml
+/agibot/software/v0/config/pnc_arm/tools/S_SetLocomotionGait.py
+/agibot/software/v0/config/pnc_arm/tools/T_LocomotionVelocity.py
+/agibot/software/v0/config/pnc_arm/tools/S_GetLocomotionGait.py
+/agibot/software/v0/config/motion_streamer/motion_streamer_t2d0_io_mocap_cfg.yaml
+/agibot/software/v0/config/motion_streamer/motion_streamer_t2d0_vr_cfg.yaml
+/agibot/software/v0/config/motion_streamer/em_motion_streamer_t2d0_io_mocap_cfg.yaml
+/agibot/software/v0/config/motion_streamer/urdf/raise_a2_t2d0_wrist.urdf
+/agibot/software/v0/config/motion_streamer/urdf/right_hand.urdf
+/agibot/software/v0/config/motion_streamer/urdf/raise_a2w_t3.urdf
+/agibot/software/v0/config/motion_streamer/urdf/raise_a2_t1d6_arm.urdf
+/agibot/software/v0/config/motion_streamer/urdf/raise_a2_t2d0_upper_body.urdf
+/agibot/software/v0/config/motion_streamer/urdf/left_hand.urdf
+/agibot/software/v0/config/motion_streamer/urdf/raise_a2_t2d0.urdf
+/agibot/software/v0/config/motion_streamer/urdf/raise_a2_t1d5_arm.urdf
+/agibot/software/v0/config/motion_streamer/em_motion_streamer_t2d0_vr_cfg.yaml
+/agibot/software/v0/config/motion_player/motion_player_t2d0_cfg.yaml
+/agibot/software/v0/config/motion_player/motion_database/T2d0_head/motion_test.mcap
+/agibot/software/v0/config/motion_player/motion_database/T2d0_head/motion_test.yaml
+/agibot/software/v0/config/motion_player/em_motion_player_t2d0_cfg.yaml
+/agibot/software/v0/config/motion_player/urdf/right_hand.urdf
+/agibot/software/v0/config/motion_player/urdf/left_hand.urdf
+/agibot/software/v0/config/motion_player/urdf/raise_a2_t2d0.urdf
+/agibot/software/v0/config/joint_tf/raise_a2_t1_foot.urdf
+/agibot/software/v0/config/motion_control/tools/S_SetLocomotionGait.py
+/agibot/software/v0/config/motion_control/tools/T_LocomotionVelocity.py
+/agibot/software/v0/config/motion_control/tools/S_GetLocomotionGait.py
+/agibot/software/v0/config/legged_odometry/A2-T2-old.urdf
+/agibot/software/v0/bin/libaimdk_protocol_mc_motion_planning_type_support.so
+/agibot/software/v0/bin/libaimdk_protocol_locomotion_type_support.so
+/agibot/software/v0/bin/libaimdk_protocol_mc_motion_channel_type_support.so
+/agibot/software/v0/bin/libaimrt_motion_player_pkg.so
+/agibot/software/v0/bin/libaimdk_protocol_mc_motion_stand_type_support.so
+/agibot/software/v0/bin/libaimdk_protocol_motion_param_type_support.so
+/agibot/software/v0/bin/libaimdk_protocol_quest_pro_controller_type_support.so
+/agibot/software/v0/bin/libaimdk_protocol_mc_motion_waist_type_support.so
+/agibot/software/v0/bin/libmotion_streamer_pkg.so
+/agibot/software/v0/bin/motion_control

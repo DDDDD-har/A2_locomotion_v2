@@ -1,0 +1,141 @@
+Read-only SSH inspection 2026-10-22. No control commands, service changes, model changes, or robot-side installs.
+Configuration excerpts and ONNX protobuf metadata only; not proof of runtime loading semantics or replacement support.
+
+python3 - <<'PY'
+> from pathlib import Path
+> import json,hashlib,importlib.util
+> <ontrol/configuration/robot/raise_a2_p1d2_flagship')
+> print('ONNX_INSTALLED',bool(importlib.util.find_spec('onnx')))
+> <arning_controller_wbc','learning_controller_wbc2']:
+>  for f in (r/d).glob('*.yaml'):
+> <SHA256',hashlib.sha256(f.read_bytes()).hexdigest())
+>   for l in f.read_text().splitlines():
+> <er_period','clip_actions','action_scale']):print(l)
+> for d in ['action_setting','model_instance_info']:
+>  for f in (r/d).glob('*.yaml'):
+>   lines=f.read_text().splitlines();print('MAP',str(f))
+>   for i,l in enumerate(lines):
+> <_JOINT_SERVO:' in l:print('\n'.join(lines[i:i+13]))
+> <re/v0/config/motion_control').rglob('*.cpp'))[:10])
+> <n (r/'learning_controller/models').glob('*.onnx')])
+> PY
+ONNX_INSTALLED False
+CONFIG /agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/learning_controller/default.yaml SHA256 70ca23250865eefc4f6164b8b6f45b5f0bc1d3bf8d62d810c3c420d2019e2c2f
+# model_file: "policy_1.pt"
+model_file_walk1: "model_0528.onnx"
+model_file_walk2: "model_0805_1.onnx"
+model_file_walk3: "model_0815.onnx"
+model_file_walk4: "model_0924.onnx"
+model_file_walk5: "model_1021.onnx"
+model_file_terrain: "terrain1.onnx"
+# model_file: "model_0113.onnx"
+num_single_obs: 46
+frame_stack: 66
+num_actions: 12
+controller_period: 0.001
+infer_period: 0.01
+action_scale: 0.5
+clip_actions: 100.0
+CONFIG /agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/learning_controller_wbc/default.yaml SHA256 68fda6521fdde7887b2a7ed75415a2323ddc19de49eceb84b6b108bc642d6793
+model_file: "250428_f2.onnx"
+model_file_stand: "250428_f2.onnx"
+num_single_obs: 73
+frame_stack: 10
+num_actions: 12
+controller_period: 0.001
+infer_period: 0.01
+action_scale: 0.5
+clip_actions: 18.0
+CONFIG /agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/learning_controller_wbc2/default.yaml SHA256 08f573963e293e5617d236d67a7d957770f935bd985abbcaef6629acdc83c275
+model_file: "250624_f1.onnx"
+num_single_obs: 76
+frame_stack: 10
+num_actions: 12
+controller_period: 0.001
+infer_period: 0.01
+action_scale: 0.5
+clip_actions: 18.0
+MAP /agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/action_setting/real_robot.yaml
+  RL_LOCOMOTION_DEFAULT:
+    TASK1:
+      runner:
+        - name: 'rl_controller'
+          enable: True
+          debug_info: True
+        - name: 'humanoid_upper_body_joint_servo'
+          enable: True
+          debug_info: True
+      period: 0.001
+      priority: 0
+      cpu_affinity: 24 # CPU 3 4
+
+  RL_LOCOMOTION_ARM_EXT_JOINT_SERVO:
+    TASK1:
+      runner:
+        - name: 'rl_controller_wbc'
+          enable: True
+          debug_info: True
+        - name: 'humanoid_upper_body_joint_servo'
+          enable: True
+          debug_info: True
+      period: 0.001
+      priority: 0
+      cpu_affinity: 24 # CPU 3 4
+
+  RL_WHOLE_BODY_EXT_JOINT_SERVO:
+    TASK1:
+      runner:
+        - name: 'rl_controller_wbc2'
+          enable: True
+          debug_info: True
+        - name: 'humanoid_upper_body_joint_servo'
+          enable: True
+          debug_info: True
+      period: 0.001
+      priority: 0
+      cpu_affinity: 24 # CPU 3 4
+
+MAP /agibot/software/v0/config/motion_control/configuration/robot/raise_a2_p1d2_flagship/model_instance_info/default.yaml
+SOURCE_FILES []
+MODEL_FILES [('model_1021.onnx', 1821832), ('policy_1.onnx', 2109893), ('model_old.onnx', 1837192), ('model_0428_2.onnx', 1821832), ('model_0326_step.onnx', 1821832), ('model_0521.onnx', 1821832), ('model_0113.onnx', 1821832), ('model_0805_1.onnx', 1821832), ('model_0924.onnx', 1821832), ('model_0923.onnx', 1821832), ('model_0229_3.onnx', 1821832), ('model_0317.onnx', 1821832), ('model.onnx', 1821832), ('terrain1.onnx', 1821832), ('model_0326_stand.onnx', 1821832), ('model_0815.onnx', 1821832), ('model_0528.onnx', 1821832)]
+agi@agibot:/agibot$ 
+python3 - <<'PY'
+> from pathlib import Path
+> import hashlib
+> <ontrol/configuration/robot/raise_a2_p1d2_flagship')
+> def var(b,p):
+>  v=0;s=0
+>  while True:
+>   c=b[p];p+=1;v|=(c&127)<<s
+>   if c<128:return v,p
+>   s+=7
+> def fields(b):
+>  p=0
+>  while p<len(b):
+>   tag,p=var(b,p);w=tag&7;n=tag>>3
+>   if w==0:v,p=var(b,p)
+>   elif w==2:k,p=var(b,p);v=b[p:p+k];p+=k
+>   elif w in (1,5):k=8 if w==1 else 4;v=b[p:p+k];p+=k
+>   else:raise ValueError(w)
+>   yield n,v
+> def first(b,n):return next(v for k,v in fields(b) if k==n)
+> <,'learning_controller_wbc2/models/250624_f1.onnx']:
+>  b=(r/sub).read_bytes();g=first(b,7)
+>  print('MODEL',sub,'SHA256',hashlib.sha256(b).hexdigest())
+>  for k,v in fields(g):
+>   if k in (11,12):
+>    t=first(first(v,2),1);shape=first(t,2)
+>    dims=[list(fields(d)) for n,d in fields(shape) if n==1]
+> <first(v,1).decode(),'dtype',first(t,1),'dims',dims)
+> PY
+MODEL learning_controller/models/model_0528.onnx SHA256 de79bcd145669af9f2103a327c7076c280b74154baf4687738bb0a81447e8be6
+input input dtype 1 dims [[(1, 1)], [(1, 3036)]]
+output output dtype 1 dims [[(1, 1)], [(1, 12)]]
+output est_vel dtype 1 dims [[(1, 1)], [(1, 3)]]
+MODEL learning_controller_wbc/models/250428_f2.onnx SHA256 8cb6c32a653843641949c5ea29cdd88d6320edd55332c589f486d880ffa75617
+input input dtype 1 dims [[(1, 1)], [(1, 730)]]
+output output dtype 1 dims [[(1, 1)], [(1, 12)]]
+MODEL learning_controller_wbc2/models/250624_f1.onnx SHA256 2fcdae36b86fd07a351e1dbe9c699958aa2e8c836e258b10cbad245245b24e9e
+input input dtype 1 dims [[(1, 1)], [(1, 760)]]
+output output dtype 1 dims [[(1, 1)], [(1, 12)]]
+agi@agibot:/agibot$ 

@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+build/
+dist/
+runs/**
+!runs/.gitkeep
+*.pt
+*.pth
+*.onnx
+*.ts
+*.npz
+*.mp4
+.env
+
+# Local compiled audit executable; source and result evidence are tracked.
+/evidence/implementation_20261022/ankle_probe

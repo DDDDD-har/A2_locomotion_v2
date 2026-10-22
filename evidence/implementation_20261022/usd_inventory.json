@@ -1,0 +1,2418 @@
+{
+  "asset": "/home/dan/simulation/Robot_sim/A2_0724_latest/robot_descriptions_public/urdf/model/model.usda",
+  "meters_per_unit": 1.0,
+  "up_axis": "Z",
+  "layers": [
+    {
+      "path": "/home/dan/simulation/Robot_sim/A2_0724_latest/robot_descriptions_public/urdf/model/model.usda",
+      "sha256": "75bec0817c884445220a384f7215bb7507ba937745eea0dc0de7485bc422142e"
+    },
+    {
+      "path": "/home/dan/simulation/Robot_sim/A2_0724_latest/robot_descriptions_public/urdf/model/payloads/materials.usda",
+      "sha256": "cf8f59ba0bd866b5da77370262685cd138a659edd76d2dedb8c433b507fc3f1a"
+    },
+    {
+      "path": "/home/dan/simulation/Robot_sim/A2_0724_latest/robot_descriptions_public/urdf/model/payloads/base.usda",
+      "sha256": "7d385ab87bb6dde6075ad731a64d602646201e04868e16d5d947c3a18f0b7920"
+    },
+    {
+      "path": "/home/dan/simulation/Robot_sim/A2_0724_latest/robot_descriptions_public/urdf/model/payloads/Physics/physx.usda",
+      "sha256": "937fcc00b23ecb4251d23d9621992ab3e6edc2d371297d03a1c5507db6699cca"
+    },
+    {
+      "path": "/home/dan/simulation/Robot_sim/A2_0724_latest/robot_descriptions_public/urdf/model/payloads/robot.usda",
+      "sha256": "9bf5fa25486efc79010b941d307a6404a5c192967ef59250841211fe29d75e55"
+    },
+    {
+      "path": "/home/dan/simulation/Robot_sim/A2_0724_latest/robot_descriptions_public/urdf/model/payloads/Physics/physics.usda",
+      "sha256": "45ce53f7cde1dee0c9be6675b03755a0cce803d7ed205252e885c76266e64dd7"
+    },
+    {
+      "path": "/home/dan/simulation/Robot_sim/A2_0724_latest/robot_descriptions_public/urdf/model/payloads/instances.usda",
+      "sha256": "684f95aeef2f6eb299c916e213dab45322afae557ea5dce1edb64b62783a2728"
+    },
+    {
+      "path": "/home/dan/simulation/Robot_sim/A2_0724_latest/robot_descriptions_public/urdf/model/payloads/geometries.usd",
+      "sha256": "60c3a1715c5f05632a43115fa7e122374cfdc7123d7d5d2ca5ba21369189fbae"
+    }
+  ],
+  "prims": [
+    {
+      "path": "/a2_t2d0_ultra/Geometry/base_link",
+      "type": "Xform",
+      "attributes": {
+        "physics:angularVelocity": "(0, 0, 0)",
+        "physics:centerOfMass": "(-0.0708895, -0.00016512, 0.16138089)",
+        "physics:density": "0.0",
+        "physics:diagonalInertia": "(0.18452874, 0.5550332, 0.59379137)",
+        "physics:kinematicEnabled": "False",
+        "physics:mass": "18.899459838867188",
+        "physics:principalAxes": "(0.7040428, -0.0009867493, 0.7101545, -0.0018394311)",
+        "physics:rigidBodyEnabled": "True",
+        "physics:startsAsleep": "False",
+        "physics:velocity": "(0, 0, 0)"
+      },
+      "relationships": {
+        "physics:simulationOwner": [],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Geometry/base_link/left_hip_roll",
+      "type": "Xform",
+      "attributes": {
+        "physics:angularVelocity": "(0, 0, 0)",
+        "physics:centerOfMass": "(0.00011252, 0.02130615, -0.07465143)",
+        "physics:density": "0.0",
+        "physics:diagonalInertia": "(0.0032522876, 0.003773052, 0.0038122805)",
+        "physics:kinematicEnabled": "False",
+        "physics:mass": "2.3905937671661377",
+        "physics:principalAxes": "(0.68848443, -0.14673805, 0.6927729, 0.15659745)",
+        "physics:rigidBodyEnabled": "True",
+        "physics:startsAsleep": "False",
+        "physics:velocity": "(0, 0, 0)"
+      },
+      "relationships": {
+        "physics:simulationOwner": [],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Geometry/base_link/left_hip_roll/left_hip_yaw",
+      "type": "Xform",
+      "attributes": {
+        "physics:angularVelocity": "(0, 0, 0)",
+        "physics:centerOfMass": "(-0.00012288, 0.0157646, 0.10828703)",
+        "physics:density": "0.0",
+        "physics:diagonalInertia": "(0.0069433725, 0.009412913, 0.014469575)",
+        "physics:kinematicEnabled": "False",
+        "physics:mass": "3.7991151809692383",
+        "physics:principalAxes": "(0.48059958, 0.5181018, 0.51800746, 0.4819366)",
+        "physics:rigidBodyEnabled": "True",
+        "physics:startsAsleep": "False",
+        "physics:velocity": "(0, 0, 0)"
+      },
+      "relationships": {
+        "physics:simulationOwner": [],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Geometry/base_link/left_hip_roll/left_hip_yaw/left_hip_pitch",
+      "type": "Xform",
+      "attributes": {
+        "physics:angularVelocity": "(0, 0, 0)",
+        "physics:centerOfMass": "(-0.06943423, 0.00469099, 0.02228242)",
+        "physics:density": "0.0",
+        "physics:diagonalInertia": "(0.013068046, 0.08892715, 0.09440001)",
+        "physics:kinematicEnabled": "False",
+        "physics:mass": "5.924618721008301",
+        "physics:principalAxes": "(0.99808437, 0.026351716, 0.0495176, 0.02609999)",
+        "physics:rigidBodyEnabled": "True",
+        "physics:startsAsleep": "False",
+        "physics:velocity": "(0, 0, 0)"
+      },
+      "relationships": {
+        "physics:simulationOwner": [],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Geometry/base_link/left_hip_roll/left_hip_yaw/left_hip_pitch/left_tarsus",
+      "type": "Xform",
+      "attributes": {
+        "physics:angularVelocity": "(0, 0, 0)",
+        "physics:centerOfMass": "(-0.17711952, 0.00417209, 0.00013325)",
+        "physics:density": "0.0",
+        "physics:diagonalInertia": "(0.0028050551, 0.02543075, 0.026743514)",
+        "physics:kinematicEnabled": "False",
+        "physics:mass": "3.021667242050171",
+        "physics:principalAxes": "(0.9996701, 0.006467369, -0.0008417632, -0.024842301)",
+        "physics:rigidBodyEnabled": "True",
+        "physics:startsAsleep": "False",
+        "physics:velocity": "(0, 0, 0)"
+      },
+      "relationships": {
+        "physics:simulationOwner": [],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Geometry/base_link/left_hip_roll/left_hip_yaw/left_hip_pitch/left_tarsus/left_toe_pitch",
+      "type": "Xform",
+      "attributes": {
+        "physics:angularVelocity": "(0, 0, 0)",
+        "physics:centerOfMass": "(0, 0, 0)",
+        "physics:density": "0.0",
+        "physics:diagonalInertia": "(0.00001128, 0.00001148, 0.00001572)",
+        "physics:kinematicEnabled": "False",
+        "physics:mass": "0.08772028237581253",
+        "physics:principalAxes": "(-0.5, 0.5, 0.5, 0.5)",
+        "physics:rigidBodyEnabled": "True",
+        "physics:startsAsleep": "False",
+        "physics:velocity": "(0, 0, 0)"
+      },
+      "relationships": {
+        "physics:simulationOwner": [],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Geometry/base_link/left_hip_roll/left_hip_yaw/left_hip_pitch/left_tarsus/left_toe_pitch/left_toe_roll",
+      "type": "Xform",
+      "attributes": {
+        "physics:angularVelocity": "(0, 0, 0)",
+        "physics:centerOfMass": "(-0.0389834, 0.00002335, 0.03167314)",
+        "physics:density": "0.0",
+        "physics:diagonalInertia": "(0.0011170754, 0.0065321014, 0.007015583)",
+        "physics:kinematicEnabled": "False",
+        "physics:mass": "1.2105821371078491",
+        "physics:principalAxes": "(0.69776565, 0.00007853922, 0.71632606, -0.00027727027)",
+        "physics:rigidBodyEnabled": "True",
+        "physics:startsAsleep": "False",
+        "physics:velocity": "(0, 0, 0)"
+      },
+      "relationships": {
+        "physics:simulationOwner": [],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Geometry/base_link/left_hip_roll/left_hip_yaw/left_hip_pitch/left_tarsus/left_toe_A",
+      "type": "Xform",
+      "attributes": {
+        "physics:angularVelocity": "(0, 0, 0)",
+        "physics:centerOfMass": "(0.016133998, 0.00025612945, 0.0015742955)",
+        "physics:density": "0.0",
+        "physics:diagonalInertia": "(0.000012814464, 0.00005946783, 0.00006878876)",
+        "physics:kinematicEnabled": "False",
+        "physics:mass": "0.09598768502473831",
+        "physics:principalAxes": "(0.99554193, 0.016134983, -0.09275494, 0.005692016)",
+        "physics:rigidBodyEnabled": "True",
+        "physics:startsAsleep": "False",
+        "physics:velocity": "(0, 0, 0)"
+      },
+      "relationships": {
+        "physics:simulationOwner": [],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Geometry/base_link/left_hip_roll/left_hip_yaw/left_hip_pitch/left_tarsus/left_toe_A/left_toe_A_rod",
+      "type": "Xform",
+      "attributes": {
+        "physics:angularVelocity": "(0, 0, 0)",
+        "physics:centerOfMass": "(-0.11950904, -4.543123e-9, 0.000020722082)",
+        "physics:density": "0.0",
+        "physics:diagonalInertia": "(0.000004138253, 0.0006250599, 0.0006275317)",
+        "physics:kinematicEnabled": "False",
+        "physics:mass": "0.13319481909275055",
+        "physics:principalAxes": "(1, 4.726111e-7, -0.0000019677395, 5.5225375e-9)",
+        "physics:rigidBodyEnabled": "True",
+        "physics:startsAsleep": "False",
+        "physics:velocity": "(0, 0, 0)"
+      },
+      "relationships": {
+        "physics:simulationOwner": [],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Geometry/base_link/left_hip_roll/left_hip_yaw/left_hip_pitch/left_tarsus/left_toe_B",
+      "type": "Xform",
+      "attributes": {
+        "physics:angularVelocity": "(0, 0, 0)",
+        "physics:centerOfMass": "(0.016133996, 0.00025612576, -0.0015742955)",
+        "physics:density": "0.0",
+        "physics:diagonalInertia": "(0.000012814464, 0.00005946783, 0.00006878876)",
+        "physics:kinematicEnabled": "False",
+        "physics:mass": "0.09598768502473831",
+        "physics:principalAxes": "(0.99554193, -0.016135046, 0.09275494, 0.0056920303)",
+        "physics:rigidBodyEnabled": "True",
+        "physics:startsAsleep": "False",
+        "physics:velocity": "(0, 0, 0)"
+      },
+      "relationships": {
+        "physics:simulationOwner": [],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Geometry/base_link/left_hip_roll/left_hip_yaw/left_hip_pitch/left_tarsus/left_toe_B/left_toe_B_rod",
+      "type": "Xform",
+      "attributes": {
+        "physics:angularVelocity": "(0, 0, 0)",
+        "physics:centerOfMass": "(-0.0725, 2.3983315e-11, 0.000027548316)",
+        "physics:density": "0.0",
+        "physics:diagonalInertia": "(0.000003413905, 0.00016889891, 0.00017106564)",
+        "physics:kinematicEnabled": "False",
+        "physics:mass": "0.09898530691862106",
+        "physics:principalAxes": "(1, -1.940121e-9, 6.062477e-10, -2.5729404e-8)",
+        "physics:rigidBodyEnabled": "True",
+        "physics:startsAsleep": "False",
+        "physics:velocity": "(0, 0, 0)"
+      },
+      "relationships": {
+        "physics:simulationOwner": [],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Geometry/base_link/right_hip_roll",
+      "type": "Xform",
+      "attributes": {
+        "physics:angularVelocity": "(0, 0, 0)",
+        "physics:centerOfMass": "(-0.00011252, 0.02130615, -0.07465143)",
+        "physics:density": "0.0",
+        "physics:diagonalInertia": "(0.0032522876, 0.003773052, 0.0038122805)",
+        "physics:kinematicEnabled": "False",
+        "physics:mass": "2.3905937671661377",
+        "physics:principalAxes": "(0.6927729, -0.15659745, 0.68848443, 0.14673805)",
+        "physics:rigidBodyEnabled": "True",
+        "physics:startsAsleep": "False",
+        "physics:velocity": "(0, 0, 0)"
+      },
+      "relationships": {
+        "physics:simulationOwner": [],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Geometry/base_link/right_hip_roll/right_hip_yaw",
+      "type": "Xform",
+      "attributes": {
+        "physics:angularVelocity": "(0, 0, 0)",
+        "physics:centerOfMass": "(-0.00012288, -0.0157646, 0.10828703)",
+        "physics:density": "0.0",
+        "physics:diagonalInertia": "(0.0069433725, 0.009412913, 0.014469575)",
+        "physics:kinematicEnabled": "False",
+        "physics:mass": "3.7991151809692383",
+        "physics:principalAxes": "(0.5181018, 0.48059958, 0.4819366, 0.51800746)",
+        "physics:rigidBodyEnabled": "True",
+        "physics:startsAsleep": "False",
+        "physics:velocity": "(0, 0, 0)"
+      },
+      "relationships": {
+        "physics:simulationOwner": [],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Geometry/base_link/right_hip_roll/right_hip_yaw/right_hip_pitch",
+      "type": "Xform",
+      "attributes": {
+        "physics:angularVelocity": "(0, 0, 0)",
+        "physics:centerOfMass": "(-0.06943423, 0.00469099, -0.02228242)",
+        "physics:density": "0.0",
+        "physics:diagonalInertia": "(0.013068046, 0.08892715, 0.09440001)",
+        "physics:kinematicEnabled": "False",
+        "physics:mass": "5.924618721008301",
+        "physics:principalAxes": "(0.99808437, -0.026351716, -0.0495176, 0.02609999)",
+        "physics:rigidBodyEnabled": "True",
+        "physics:startsAsleep": "False",
+        "physics:velocity": "(0, 0, 0)"
+      },
+      "relationships": {
+        "physics:simulationOwner": [],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Geometry/base_link/right_hip_roll/right_hip_yaw/right_hip_pitch/right_tarsus",
+      "type": "Xform",
+      "attributes": {
+        "physics:angularVelocity": "(0, 0, 0)",
+        "physics:centerOfMass": "(-0.17711952, 0.00417209, -0.00013325)",
+        "physics:density": "0.0",
+        "physics:diagonalInertia": "(0.0028050551, 0.02543075, 0.026743514)",
+        "physics:kinematicEnabled": "False",
+        "physics:mass": "3.021667242050171",
+        "physics:principalAxes": "(0.9996701, -0.006467369, 0.0008417632, -0.024842301)",
+        "physics:rigidBodyEnabled": "True",
+        "physics:startsAsleep": "False",
+        "physics:velocity": "(0, 0, 0)"
+      },
+      "relationships": {
+        "physics:simulationOwner": [],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Geometry/base_link/right_hip_roll/right_hip_yaw/right_hip_pitch/right_tarsus/right_toe_pitch",
+      "type": "Xform",
+      "attributes": {
+        "physics:angularVelocity": "(0, 0, 0)",
+        "physics:centerOfMass": "(0, 0, 0)",
+        "physics:density": "0.0",
+        "physics:diagonalInertia": "(0.00001128, 0.00001148, 0.00001572)",
+        "physics:kinematicEnabled": "False",
+        "physics:mass": "0.08772028237581253",
+        "physics:principalAxes": "(-0.5, 0.5, 0.5, 0.5)",
+        "physics:rigidBodyEnabled": "True",
+        "physics:startsAsleep": "False",
+        "physics:velocity": "(0, 0, 0)"
+      },
+      "relationships": {
+        "physics:simulationOwner": [],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Geometry/base_link/right_hip_roll/right_hip_yaw/right_hip_pitch/right_tarsus/right_toe_pitch/right_toe_roll",
+      "type": "Xform",
+      "attributes": {
+        "physics:angularVelocity": "(0, 0, 0)",
+        "physics:centerOfMass": "(-0.0389834, -0.00002335, 0.03167314)",
+        "physics:density": "0.0",
+        "physics:diagonalInertia": "(0.0011170754, 0.0065321014, 0.007015583)",
+        "physics:kinematicEnabled": "False",
+        "physics:mass": "1.2105821371078491",
+        "physics:principalAxes": "(0.69776565, -0.00007853922, 0.71632606, 0.00027727027)",
+        "physics:rigidBodyEnabled": "True",
+        "physics:startsAsleep": "False",
+        "physics:velocity": "(0, 0, 0)"
+      },
+      "relationships": {
+        "physics:simulationOwner": [],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Geometry/base_link/right_hip_roll/right_hip_yaw/right_hip_pitch/right_tarsus/right_toe_A",
+      "type": "Xform",
+      "attributes": {
+        "physics:angularVelocity": "(0, 0, 0)",
+        "physics:centerOfMass": "(0.016156461, 0.0002564282, -0.0015742955)",
+        "physics:density": "0.0",
+        "physics:diagonalInertia": "(0.000012814461, 0.000059467846, 0.00006878875)",
+        "physics:kinematicEnabled": "False",
+        "physics:mass": "0.09598768502473831",
+        "physics:principalAxes": "(0.99554217, -0.016124804, 0.092754856, 0.0056884023)",
+        "physics:rigidBodyEnabled": "True",
+        "physics:startsAsleep": "False",
+        "physics:velocity": "(0, 0, 0)"
+      },
+      "relationships": {
+        "physics:simulationOwner": [],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Geometry/base_link/right_hip_roll/right_hip_yaw/right_hip_pitch/right_tarsus/right_toe_A/right_toe_A_rod",
+      "type": "Xform",
+      "attributes": {
+        "physics:angularVelocity": "(0, 0, 0)",
+        "physics:centerOfMass": "(-0.11950678, 0.000027677503, 0.00002072369)",
+        "physics:density": "0.0",
+        "physics:diagonalInertia": "(0.000004138253, 0.0006250599, 0.0006275317)",
+        "physics:kinematicEnabled": "False",
+        "physics:mass": "0.13319481909275055",
+        "physics:principalAxes": "(1, 5.155568e-7, -0.0000019677555, 0.000021660962)",
+        "physics:rigidBodyEnabled": "True",
+        "physics:startsAsleep": "False",
+        "physics:velocity": "(0, 0, 0)"
+      },
+      "relationships": {
+        "physics:simulationOwner": [],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Geometry/base_link/right_hip_roll/right_hip_yaw/right_hip_pitch/right_tarsus/right_toe_B",
+      "type": "Xform",
+      "attributes": {
+        "physics:angularVelocity": "(0, 0, 0)",
+        "physics:centerOfMass": "(0.01616054, 0.00025589552, 0.0015742955)",
+        "physics:density": "0.0",
+        "physics:diagonalInertia": "(0.000012814454, 0.00005946789, 0.000068788715)",
+        "physics:kinematicEnabled": "False",
+        "physics:mass": "0.09598768502473831",
+        "physics:principalAxes": "(0.99554276, 0.016091108, -0.092754565, 0.0056764754)",
+        "physics:rigidBodyEnabled": "True",
+        "physics:startsAsleep": "False",
+        "physics:velocity": "(0, 0, 0)"
+      },
+      "relationships": {
+        "physics:simulationOwner": [],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Geometry/base_link/right_hip_roll/right_hip_yaw/right_hip_pitch/right_tarsus/right_toe_B/right_toe_B_rod",
+      "type": "Xform",
+      "attributes": {
+        "physics:angularVelocity": "(0, 0, 0)",
+        "physics:centerOfMass": "(-0.07249774, 0.000029717434, 0.000027547849)",
+        "physics:density": "0.0",
+        "physics:diagonalInertia": "(0.000003413905, 0.00016889891, 0.00017106564)",
+        "physics:kinematicEnabled": "False",
+        "physics:mass": "0.09898530691862106",
+        "physics:principalAxes": "(1, -1.5987183e-9, 4.985475e-10, 0.000021642632)",
+        "physics:rigidBodyEnabled": "True",
+        "physics:startsAsleep": "False",
+        "physics:velocity": "(0, 0, 0)"
+      },
+      "relationships": {
+        "physics:simulationOwner": [],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Geometry/base_link/head_link01",
+      "type": "Xform",
+      "attributes": {
+        "physics:angularVelocity": "(0, 0, 0)",
+        "physics:centerOfMass": "(-0.00154008, 0.00649494, 0.11627791)",
+        "physics:density": "0.0",
+        "physics:diagonalInertia": "(0.0014674432, 0.0038135075, 0.003956849)",
+        "physics:kinematicEnabled": "False",
+        "physics:mass": "1.3988949060440063",
+        "physics:principalAxes": "(0.49454927, 0.43832982, 0.602955, 0.44691533)",
+        "physics:rigidBodyEnabled": "True",
+        "physics:startsAsleep": "False",
+        "physics:velocity": "(0, 0, 0)"
+      },
+      "relationships": {
+        "physics:simulationOwner": [],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Geometry/base_link/head_link01/head_link02",
+      "type": "Xform",
+      "attributes": {
+        "physics:angularVelocity": "(0, 0, 0)",
+        "physics:centerOfMass": "(0.03256533, 0.02834041, 0.00009476)",
+        "physics:density": "0.0",
+        "physics:diagonalInertia": "(0.003190093, 0.003609514, 0.0040081427)",
+        "physics:kinematicEnabled": "False",
+        "physics:mass": "0.6560693979263306",
+        "physics:principalAxes": "(-0.66830045, 0.66835964, -0.23326643, -0.2285973)",
+        "physics:rigidBodyEnabled": "True",
+        "physics:startsAsleep": "False",
+        "physics:velocity": "(0, 0, 0)"
+      },
+      "relationships": {
+        "physics:simulationOwner": [],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Geometry/base_link/logo",
+      "type": "Xform",
+      "attributes": {
+        "physics:angularVelocity": "(0, 0, 0)",
+        "physics:centerOfMass": "(0, 0, 0)",
+        "physics:density": "0.0",
+        "physics:diagonalInertia": "(0.000001, 0.000001, 0.000001)",
+        "physics:kinematicEnabled": "False",
+        "physics:mass": "0.0010000000474974513",
+        "physics:principalAxes": "(1, 0, 0, 0)",
+        "physics:rigidBodyEnabled": "True",
+        "physics:startsAsleep": "False",
+        "physics:velocity": "(0, 0, 0)"
+      },
+      "relationships": {
+        "physics:simulationOwner": [],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Geometry/base_link/left_arm_link_base/left_arm_link01",
+      "type": "Xform",
+      "attributes": {
+        "physics:angularVelocity": "(0, 0, 0)",
+        "physics:centerOfMass": "(-0.00233, 0.008782, 0.03287)",
+        "physics:density": "0.0",
+        "physics:diagonalInertia": "(0.00036500284, 0.00055752887, 0.00059546833)",
+        "physics:kinematicEnabled": "False",
+        "physics:mass": "0.27694401144981384",
+        "physics:principalAxes": "(-0.5522371, 0.45418227, 0.5802081, 0.39001435)",
+        "physics:rigidBodyEnabled": "True",
+        "physics:startsAsleep": "False",
+        "physics:velocity": "(0, 0, 0)"
+      },
+      "relationships": {
+        "physics:simulationOwner": [],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Geometry/base_link/left_arm_link_base/left_arm_link01/left_arm_link02",
+      "type": "Xform",
+      "attributes": {
+        "physics:angularVelocity": "(0, 0, 0)",
+        "physics:centerOfMass": "(-0.000451, -0.051682, -0.001084)",
+        "physics:density": "0.0",
+        "physics:diagonalInertia": "(0.002877614, 0.011711172, 0.011984214)",
+        "physics:kinematicEnabled": "False",
+        "physics:mass": "2.852113962173462",
+        "physics:principalAxes": "(0.50613624, -0.49161735, -0.50171864, -0.5004167)",
+        "physics:rigidBodyEnabled": "True",
+        "physics:startsAsleep": "False",
+        "physics:velocity": "(0, 0, 0)"
+      },
+      "relationships": {
+        "physics:simulationOwner": [],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Geometry/base_link/left_arm_link_base/left_arm_link01/left_arm_link02/left_arm_link03",
+      "type": "Xform",
+      "attributes": {
+        "physics:angularVelocity": "(0, 0, 0)",
+        "physics:centerOfMass": "(-0.000673, 0.001065, 0.079222)",
+        "physics:density": "0.0",
+        "physics:diagonalInertia": "(0.0011886436, 0.0020296322, 0.002186724)",
+        "physics:kinematicEnabled": "False",
+        "physics:mass": "1.3102949857711792",
+        "physics:principalAxes": "(0.5152516, 0.4811018, 0.50956815, 0.49335298)",
+        "physics:rigidBodyEnabled": "True",
+        "physics:startsAsleep": "False",
+        "physics:velocity": "(0, 0, 0)"
+      },
+      "relationships": {
+        "physics:simulationOwner": [],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Geometry/base_link/left_arm_link_base/left_arm_link01/left_arm_link02/left_arm_link03/left_arm_link04",
+      "type": "Xform",
+      "attributes": {
+        "physics:angularVelocity": "(0, 0, 0)",
+        "physics:centerOfMass": "(0.000273, -0.066853, -0.007408)",
+        "physics:density": "0.0",
+        "physics:diagonalInertia": "(0.0003665493, 0.00089268456, 0.0009087661)",
+        "physics:kinematicEnabled": "False",
+        "physics:mass": "0.6773430109024048",
+        "physics:principalAxes": "(-0.23469579, 0.6669062, 0.6934176, -0.13901827)",
+        "physics:rigidBodyEnabled": "True",
+        "physics:startsAsleep": "False",
+        "physics:velocity": "(0, 0, 0)"
+      },
+      "relationships": {
+        "physics:simulationOwner": [],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Geometry/base_link/left_arm_link_base/left_arm_link01/left_arm_link02/left_arm_link03/left_arm_link04/left_arm_link05",
+      "type": "Xform",
+      "attributes": {
+        "physics:angularVelocity": "(0, 0, 0)",
+        "physics:centerOfMass": "(-0.001962, -0.000002, 0.071786)",
+        "physics:density": "0.0",
+        "physics:diagonalInertia": "(0.00022845062, 0.000618, 0.0006385494)",
+        "physics:kinematicEnabled": "False",
+        "physics:mass": "0.260886013507843",
+        "physics:principalAxes": "(0.6940457, 0, 0.71993095, 0)",
+        "physics:rigidBodyEnabled": "True",
+        "physics:startsAsleep": "False",
+        "physics:velocity": "(0, 0, 0)"
+      },
+      "relationships": {
+        "physics:simulationOwner": [],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Geometry/base_link/left_arm_link_base/left_arm_link01/left_arm_link02/left_arm_link03/left_arm_link04/left_arm_link05/left_arm_link06",
+      "type": "Xform",
+      "attributes": {
+        "physics:angularVelocity": "(0, 0, 0)",
+        "physics:centerOfMass": "(0.00018011, -0.00021701, 0)",
+        "physics:density": "0.0",
+        "physics:diagonalInertia": "(7.1e-7, 0.00000173, 0.00000197)",
+        "physics:kinematicEnabled": "False",
+        "physics:mass": "0.025046270340681076",
+        "physics:principalAxes": "(0.70710677, 0, 0.70710677, 0)",
+        "physics:rigidBodyEnabled": "True",
+        "physics:startsAsleep": "False",
+        "physics:velocity": "(0, 0, 0)"
+      },
+      "relationships": {
+        "physics:simulationOwner": [],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Geometry/base_link/left_arm_link_base/left_arm_link01/left_arm_link02/left_arm_link03/left_arm_link04/left_arm_link05/left_arm_link06/left_arm_link07",
+      "type": "Xform",
+      "attributes": {
+        "physics:angularVelocity": "(0, 0, 0)",
+        "physics:centerOfMass": "(-0.01211757, -0.00009712, 0.00886324)",
+        "physics:density": "0.0",
+        "physics:diagonalInertia": "(0.000007670502, 0.000011401141, 0.000013548357)",
+        "physics:kinematicEnabled": "False",
+        "physics:mass": "0.05050218850374222",
+        "physics:principalAxes": "(0.9865694, 0.0027432202, 0.16301784, 0.009920516)",
+        "physics:rigidBodyEnabled": "True",
+        "physics:startsAsleep": "False",
+        "physics:velocity": "(0, 0, 0)"
+      },
+      "relationships": {
+        "physics:simulationOwner": [],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Geometry/base_link/left_arm_link_base/left_arm_link01/left_arm_link02/left_arm_link03/left_arm_link04/left_arm_link05/left_arm_link06/left_arm_link07/left_hand",
+      "type": "Xform",
+      "attributes": {
+        "physics:angularVelocity": "(0, 0, 0)",
+        "physics:centerOfMass": "(-0.0017434685, 0.005275792, 0.063064575)",
+        "physics:density": "0.0",
+        "physics:diagonalInertia": "(0.0000873156, 0.00013139693, 0.00006858565)",
+        "physics:kinematicEnabled": "False",
+        "physics:mass": "0.15395164489746094",
+        "physics:principalAxes": "(1, 0, 0, 0)",
+        "physics:rigidBodyEnabled": "True",
+        "physics:startsAsleep": "False",
+        "physics:velocity": "(0, 0, 0)"
+      },
+      "relationships": {
+        "physics:simulationOwner": [],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Geometry/base_link/left_arm_link_base/left_arm_link01/left_arm_link02/left_arm_link03/left_arm_link04/left_arm_link05/left_wrist_motor_A",
+      "type": "Xform",
+      "attributes": {
+        "physics:angularVelocity": "(0, 0, 0)",
+        "physics:centerOfMass": "(0, 0, 0)",
+        "physics:density": "0.0",
+        "physics:diagonalInertia": "(0.000001, 0.000001, 0.000001)",
+        "physics:kinematicEnabled": "False",
+        "physics:mass": "0.0010000000474974513",
+        "physics:principalAxes": "(1, 0, 0, 0)",
+        "physics:rigidBodyEnabled": "True",
+        "physics:startsAsleep": "False",
+        "physics:velocity": "(0, 0, 0)"
+      },
+      "relationships": {
+        "physics:simulationOwner": [],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Geometry/base_link/left_arm_link_base/left_arm_link01/left_arm_link02/left_arm_link03/left_arm_link04/left_arm_link05/left_wrist_motor_A/left_wrist_rod_A",
+      "type": "Xform",
+      "attributes": {
+        "physics:angularVelocity": "(0, 0, 0)",
+        "physics:centerOfMass": "(0, 0, 0)",
+        "physics:density": "0.0",
+        "physics:diagonalInertia": "(0.000001, 0.000001, 0.000001)",
+        "physics:kinematicEnabled": "False",
+        "physics:mass": "0.0010000000474974513",
+        "physics:principalAxes": "(1, 0, 0, 0)",
+        "physics:rigidBodyEnabled": "True",
+        "physics:startsAsleep": "False",
+        "physics:velocity": "(0, 0, 0)"
+      },
+      "relationships": {
+        "physics:simulationOwner": [],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Geometry/base_link/left_arm_link_base/left_arm_link01/left_arm_link02/left_arm_link03/left_arm_link04/left_arm_link05/left_wrist_motor_B",
+      "type": "Xform",
+      "attributes": {
+        "physics:angularVelocity": "(0, 0, 0)",
+        "physics:centerOfMass": "(0, 0, 0)",
+        "physics:density": "0.0",
+        "physics:diagonalInertia": "(0.000001, 0.000001, 0.000001)",
+        "physics:kinematicEnabled": "False",
+        "physics:mass": "0.0010000000474974513",
+        "physics:principalAxes": "(1, 0, 0, 0)",
+        "physics:rigidBodyEnabled": "True",
+        "physics:startsAsleep": "False",
+        "physics:velocity": "(0, 0, 0)"
+      },
+      "relationships": {
+        "physics:simulationOwner": [],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Geometry/base_link/left_arm_link_base/left_arm_link01/left_arm_link02/left_arm_link03/left_arm_link04/left_arm_link05/left_wrist_motor_B/left_wrist_rod_B",
+      "type": "Xform",
+      "attributes": {
+        "physics:angularVelocity": "(0, 0, 0)",
+        "physics:centerOfMass": "(0, 0, 0)",
+        "physics:density": "0.0",
+        "physics:diagonalInertia": "(0.000001, 0.000001, 0.000001)",
+        "physics:kinematicEnabled": "False",
+        "physics:mass": "0.0010000000474974513",
+        "physics:principalAxes": "(1, 0, 0, 0)",
+        "physics:rigidBodyEnabled": "True",
+        "physics:startsAsleep": "False",
+        "physics:velocity": "(0, 0, 0)"
+      },
+      "relationships": {
+        "physics:simulationOwner": [],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Geometry/base_link/right_arm_link_base/right_arm_link01",
+      "type": "Xform",
+      "attributes": {
+        "physics:angularVelocity": "(0, 0, 0)",
+        "physics:centerOfMass": "(-0.00233, 0.008782, -0.03287)",
+        "physics:density": "0.0",
+        "physics:diagonalInertia": "(0.00036500284, 0.00055752887, 0.00059546833)",
+        "physics:kinematicEnabled": "False",
+        "physics:mass": "0.27694401144981384",
+        "physics:principalAxes": "(-0.45418227, 0.5522371, 0.39001435, 0.5802081)",
+        "physics:rigidBodyEnabled": "True",
+        "physics:startsAsleep": "False",
+        "physics:velocity": "(0, 0, 0)"
+      },
+      "relationships": {
+        "physics:simulationOwner": [],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Geometry/base_link/right_arm_link_base/right_arm_link01/right_arm_link02",
+      "type": "Xform",
+      "attributes": {
+        "physics:angularVelocity": "(0, 0, 0)",
+        "physics:centerOfMass": "(-0.000451, 0.051682, -0.001084)",
+        "physics:density": "0.0",
+        "physics:diagonalInertia": "(0.002877614, 0.011711172, 0.011984214)",
+        "physics:kinematicEnabled": "False",
+        "physics:mass": "2.852113962173462",
+        "physics:principalAxes": "(-0.5004167, 0.50171864, 0.49161735, 0.50613624)",
+        "physics:rigidBodyEnabled": "True",
+        "physics:startsAsleep": "False",
+        "physics:velocity": "(0, 0, 0)"
+      },
+      "relationships": {
+        "physics:simulationOwner": [],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Geometry/base_link/right_arm_link_base/right_arm_link01/right_arm_link02/right_arm_link03",
+      "type": "Xform",
+      "attributes": {
+        "physics:angularVelocity": "(0, 0, 0)",
+        "physics:centerOfMass": "(-0.000673, 0.001065, -0.079222)",
+        "physics:density": "0.0",
+        "physics:diagonalInertia": "(0.0011886436, 0.0020296322, 0.002186724)",
+        "physics:kinematicEnabled": "False",
+        "physics:mass": "1.3102949857711792",
+        "physics:principalAxes": "(0.50956815, 0.49335298, 0.5152516, 0.4811018)",
+        "physics:rigidBodyEnabled": "True",
+        "physics:startsAsleep": "False",
+        "physics:velocity": "(0, 0, 0)"
+      },
+      "relationships": {
+        "physics:simulationOwner": [],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Geometry/base_link/right_arm_link_base/right_arm_link01/right_arm_link02/right_arm_link03/right_arm_link04",
+      "type": "Xform",
+      "attributes": {
+        "physics:angularVelocity": "(0, 0, 0)",
+        "physics:centerOfMass": "(0.000273, 0.066853, -0.007408)",
+        "physics:density": "0.0",
+        "physics:diagonalInertia": "(0.0003665493, 0.00089268456, 0.0009087661)",
+        "physics:kinematicEnabled": "False",
+        "physics:mass": "0.6773430109024048",
+        "physics:principalAxes": "(0.13901827, 0.6934176, 0.6669062, 0.23469579)",
+        "physics:rigidBodyEnabled": "True",
+        "physics:startsAsleep": "False",
+        "physics:velocity": "(0, 0, 0)"
+      },
+      "relationships": {
+        "physics:simulationOwner": [],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Geometry/base_link/right_arm_link_base/right_arm_link01/right_arm_link02/right_arm_link03/right_arm_link04/right_arm_link05",
+      "type": "Xform",
+      "attributes": {
+        "physics:angularVelocity": "(0, 0, 0)",
+        "physics:centerOfMass": "(-0.001962, -0.000002, -0.071786)",
+        "physics:density": "0.0",
+        "physics:diagonalInertia": "(0.00022845062, 0.000618, 0.0006385494)",
+        "physics:kinematicEnabled": "False",
+        "physics:mass": "0.260886013507843",
+        "physics:principalAxes": "(0.71993095, 0, 0.6940457, 0)",
+        "physics:rigidBodyEnabled": "True",
+        "physics:startsAsleep": "False",
+        "physics:velocity": "(0, 0, 0)"
+      },
+      "relationships": {
+        "physics:simulationOwner": [],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Geometry/base_link/right_arm_link_base/right_arm_link01/right_arm_link02/right_arm_link03/right_arm_link04/right_arm_link05/right_arm_link06",
+      "type": "Xform",
+      "attributes": {
+        "physics:angularVelocity": "(0, 0, 0)",
+        "physics:centerOfMass": "(-0.00018011, -0.00021701, 0)",
+        "physics:density": "0.0",
+        "physics:diagonalInertia": "(7.1e-7, 0.00000173, 0.00000197)",
+        "physics:kinematicEnabled": "False",
+        "physics:mass": "0.025046270340681076",
+        "physics:principalAxes": "(0.70710677, 0, 0.70710677, 0)",
+        "physics:rigidBodyEnabled": "True",
+        "physics:startsAsleep": "False",
+        "physics:velocity": "(0, 0, 0)"
+      },
+      "relationships": {
+        "physics:simulationOwner": [],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Geometry/base_link/right_arm_link_base/right_arm_link01/right_arm_link02/right_arm_link03/right_arm_link04/right_arm_link05/right_arm_link06/right_arm_link07",
+      "type": "Xform",
+      "attributes": {
+        "physics:angularVelocity": "(0, 0, 0)",
+        "physics:centerOfMass": "(0.01211757, -0.00009712, 0.00886324)",
+        "physics:density": "0.0",
+        "physics:diagonalInertia": "(0.000007670502, 0.000011401141, 0.000013548357)",
+        "physics:kinematicEnabled": "False",
+        "physics:mass": "0.05050218850374222",
+        "physics:principalAxes": "(0.9865694, 0.0027432202, -0.16301784, -0.009920516)",
+        "physics:rigidBodyEnabled": "True",
+        "physics:startsAsleep": "False",
+        "physics:velocity": "(0, 0, 0)"
+      },
+      "relationships": {
+        "physics:simulationOwner": [],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Geometry/base_link/right_arm_link_base/right_arm_link01/right_arm_link02/right_arm_link03/right_arm_link04/right_arm_link05/right_arm_link06/right_arm_link07/right_hand",
+      "type": "Xform",
+      "attributes": {
+        "physics:angularVelocity": "(0, 0, 0)",
+        "physics:centerOfMass": "(-0.0017434685, -0.005275792, 0.063064575)",
+        "physics:density": "0.0",
+        "physics:diagonalInertia": "(0.0000873156, 0.00013139693, 0.00006858565)",
+        "physics:kinematicEnabled": "False",
+        "physics:mass": "0.15395164489746094",
+        "physics:principalAxes": "(1, 0, 0, 0)",
+        "physics:rigidBodyEnabled": "True",
+        "physics:startsAsleep": "False",
+        "physics:velocity": "(0, 0, 0)"
+      },
+      "relationships": {
+        "physics:simulationOwner": [],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Geometry/base_link/right_arm_link_base/right_arm_link01/right_arm_link02/right_arm_link03/right_arm_link04/right_arm_link05/right_wrist_motor_A",
+      "type": "Xform",
+      "attributes": {
+        "physics:angularVelocity": "(0, 0, 0)",
+        "physics:centerOfMass": "(0, 0, 0)",
+        "physics:density": "0.0",
+        "physics:diagonalInertia": "(0.000001, 0.000001, 0.000001)",
+        "physics:kinematicEnabled": "False",
+        "physics:mass": "0.0010000000474974513",
+        "physics:principalAxes": "(1, 0, 0, 0)",
+        "physics:rigidBodyEnabled": "True",
+        "physics:startsAsleep": "False",
+        "physics:velocity": "(0, 0, 0)"
+      },
+      "relationships": {
+        "physics:simulationOwner": [],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Geometry/base_link/right_arm_link_base/right_arm_link01/right_arm_link02/right_arm_link03/right_arm_link04/right_arm_link05/right_wrist_motor_A/right_wrist_rod_A",
+      "type": "Xform",
+      "attributes": {
+        "physics:angularVelocity": "(0, 0, 0)",
+        "physics:centerOfMass": "(0, 0, 0)",
+        "physics:density": "0.0",
+        "physics:diagonalInertia": "(0.000001, 0.000001, 0.000001)",
+        "physics:kinematicEnabled": "False",
+        "physics:mass": "0.0010000000474974513",
+        "physics:principalAxes": "(1, 0, 0, 0)",
+        "physics:rigidBodyEnabled": "True",
+        "physics:startsAsleep": "False",
+        "physics:velocity": "(0, 0, 0)"
+      },
+      "relationships": {
+        "physics:simulationOwner": [],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Geometry/base_link/right_arm_link_base/right_arm_link01/right_arm_link02/right_arm_link03/right_arm_link04/right_arm_link05/right_wrist_motor_B",
+      "type": "Xform",
+      "attributes": {
+        "physics:angularVelocity": "(0, 0, 0)",
+        "physics:centerOfMass": "(0, 0, 0)",
+        "physics:density": "0.0",
+        "physics:diagonalInertia": "(0.000001, 0.000001, 0.000001)",
+        "physics:kinematicEnabled": "False",
+        "physics:mass": "0.0010000000474974513",
+        "physics:principalAxes": "(1, 0, 0, 0)",
+        "physics:rigidBodyEnabled": "True",
+        "physics:startsAsleep": "False",
+        "physics:velocity": "(0, 0, 0)"
+      },
+      "relationships": {
+        "physics:simulationOwner": [],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Geometry/base_link/right_arm_link_base/right_arm_link01/right_arm_link02/right_arm_link03/right_arm_link04/right_arm_link05/right_wrist_motor_B/right_wrist_rod_B",
+      "type": "Xform",
+      "attributes": {
+        "physics:angularVelocity": "(0, 0, 0)",
+        "physics:centerOfMass": "(0, 0, 0)",
+        "physics:density": "0.0",
+        "physics:diagonalInertia": "(0.000001, 0.000001, 0.000001)",
+        "physics:kinematicEnabled": "False",
+        "physics:mass": "0.0010000000474974513",
+        "physics:principalAxes": "(1, 0, 0, 0)",
+        "physics:rigidBodyEnabled": "True",
+        "physics:startsAsleep": "False",
+        "physics:velocity": "(0, 0, 0)"
+      },
+      "relationships": {
+        "physics:simulationOwner": [],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Physics/root_joint",
+      "type": "PhysicsFixedJoint",
+      "attributes": {
+        "physics:breakForce": "inf",
+        "physics:breakTorque": "inf",
+        "physics:collisionEnabled": "False",
+        "physics:excludeFromArticulation": "False",
+        "physics:jointEnabled": "False",
+        "physics:localPos0": "(0, 0, 0)",
+        "physics:localPos1": "(0, 0, 0)",
+        "physics:localRot0": "(1, 0, 0, 0)",
+        "physics:localRot1": "(1, 0, 0, 0)"
+      },
+      "relationships": {
+        "physics:body0": [
+          "/a2_t2d0_ultra"
+        ],
+        "physics:body1": [
+          "/a2_t2d0_ultra/Geometry/base_link"
+        ],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Physics/idx01_left_hip_roll",
+      "type": "PhysicsRevoluteJoint",
+      "attributes": {
+        "drive:angular:physics:damping": "0.0",
+        "drive:angular:physics:maxForce": "120.0",
+        "drive:angular:physics:stiffness": "0.0",
+        "drive:angular:physics:targetPosition": "0.0",
+        "drive:angular:physics:targetVelocity": "0.0",
+        "drive:angular:physics:type": "force",
+        "physics:axis": "Z",
+        "physics:breakForce": "inf",
+        "physics:breakTorque": "inf",
+        "physics:collisionEnabled": "False",
+        "physics:excludeFromArticulation": "False",
+        "physics:jointEnabled": "True",
+        "physics:localPos0": "(-0.0808, 0.105, -0.0652)",
+        "physics:localPos1": "(0, 0, 0)",
+        "physics:localRot0": "(0.65328, 0.27059814, 0.27059916, 0.65328246)",
+        "physics:localRot1": "(1, 0, 0, 0)",
+        "physics:lowerLimit": "-39.992454528808594",
+        "physics:upperLimit": "39.992454528808594",
+        "physxJoint:maxJointVelocity": "687.5493774414062"
+      },
+      "relationships": {
+        "physics:body0": [
+          "/a2_t2d0_ultra/Geometry/base_link"
+        ],
+        "physics:body1": [
+          "/a2_t2d0_ultra/Geometry/base_link/left_hip_roll"
+        ],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Physics/idx02_left_hip_yaw",
+      "type": "PhysicsRevoluteJoint",
+      "attributes": {
+        "drive:angular:physics:damping": "0.0",
+        "drive:angular:physics:maxForce": "120.0",
+        "drive:angular:physics:stiffness": "0.0",
+        "drive:angular:physics:targetPosition": "0.0",
+        "drive:angular:physics:targetVelocity": "0.0",
+        "drive:angular:physics:type": "force",
+        "physics:axis": "Z",
+        "physics:breakForce": "inf",
+        "physics:breakTorque": "inf",
+        "physics:collisionEnabled": "False",
+        "physics:excludeFromArticulation": "False",
+        "physics:jointEnabled": "True",
+        "physics:localPos0": "(-1.3877788e-17, -0.017, -0.0682)",
+        "physics:localPos1": "(0, 0, 0)",
+        "physics:localRot0": "(0.49999815, 0.5, -0.5, 0.50000185)",
+        "physics:localRot1": "(1, 0, 0, 0)",
+        "physics:lowerLimit": "-89.95437622070312",
+        "physics:upperLimit": "89.95437622070312",
+        "physxJoint:maxJointVelocity": "687.5493774414062"
+      },
+      "relationships": {
+        "physics:body0": [
+          "/a2_t2d0_ultra/Geometry/base_link/left_hip_roll"
+        ],
+        "physics:body1": [
+          "/a2_t2d0_ultra/Geometry/base_link/left_hip_roll/left_hip_yaw"
+        ],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Physics/idx03_left_hip_pitch",
+      "type": "PhysicsRevoluteJoint",
+      "attributes": {
+        "drive:angular:physics:damping": "0.0",
+        "drive:angular:physics:maxForce": "140.0",
+        "drive:angular:physics:stiffness": "0.0",
+        "drive:angular:physics:targetPosition": "0.0",
+        "drive:angular:physics:targetVelocity": "0.0",
+        "drive:angular:physics:type": "force",
+        "physics:axis": "Z",
+        "physics:breakForce": "inf",
+        "physics:breakTorque": "inf",
+        "physics:collisionEnabled": "False",
+        "physics:excludeFromArticulation": "False",
+        "physics:jointEnabled": "True",
+        "physics:localPos0": "(2.7755576e-17, -0.02, 0.1205)",
+        "physics:localPos1": "(0, 0, 0)",
+        "physics:localRot0": "(-0.65328, -0.65328246, -0.27059814, 0.27059916)",
+        "physics:localRot1": "(1, 0, 0, 0)",
+        "physics:lowerLimit": "-110.0",
+        "physics:upperLimit": "45.0",
+        "physxJoint:maxJointVelocity": "687.5493774414062"
+      },
+      "relationships": {
+        "physics:body0": [
+          "/a2_t2d0_ultra/Geometry/base_link/left_hip_roll/left_hip_yaw"
+        ],
+        "physics:body1": [
+          "/a2_t2d0_ultra/Geometry/base_link/left_hip_roll/left_hip_yaw/left_hip_pitch"
+        ],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Physics/idx04_left_tarsus",
+      "type": "PhysicsRevoluteJoint",
+      "attributes": {
+        "drive:angular:physics:damping": "0.0",
+        "drive:angular:physics:maxForce": "140.0",
+        "drive:angular:physics:stiffness": "0.0",
+        "drive:angular:physics:targetPosition": "0.0",
+        "drive:angular:physics:targetVelocity": "0.0",
+        "drive:angular:physics:type": "force",
+        "physics:axis": "Z",
+        "physics:breakForce": "inf",
+        "physics:breakTorque": "inf",
+        "physics:collisionEnabled": "False",
+        "physics:excludeFromArticulation": "False",
+        "physics:jointEnabled": "True",
+        "physics:localPos0": "(-0.34, -6.938894e-18, 2.7755576e-17)",
+        "physics:localPos1": "(0, 0, 0)",
+        "physics:localRot0": "(1, 0, 0, 0)",
+        "physics:localRot1": "(1, 0, 0, 0)",
+        "physics:lowerLimit": "-5.0",
+        "physics:upperLimit": "140.0",
+        "physxJoint:maxJointVelocity": "687.5493774414062"
+      },
+      "relationships": {
+        "physics:body0": [
+          "/a2_t2d0_ultra/Geometry/base_link/left_hip_roll/left_hip_yaw/left_hip_pitch"
+        ],
+        "physics:body1": [
+          "/a2_t2d0_ultra/Geometry/base_link/left_hip_roll/left_hip_yaw/left_hip_pitch/left_tarsus"
+        ],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Physics/idx05_left_toe_pitch",
+      "type": "PhysicsRevoluteJoint",
+      "attributes": {
+        "drive:angular:physics:damping": "0.0",
+        "drive:angular:physics:maxForce": "50.0",
+        "drive:angular:physics:stiffness": "0.0",
+        "drive:angular:physics:targetPosition": "0.0",
+        "drive:angular:physics:targetVelocity": "0.0",
+        "drive:angular:physics:type": "force",
+        "physics:axis": "Z",
+        "physics:breakForce": "inf",
+        "physics:breakTorque": "inf",
+        "physics:collisionEnabled": "False",
+        "physics:excludeFromArticulation": "False",
+        "physics:jointEnabled": "True",
+        "physics:localPos0": "(-0.377, 0, -2.7755576e-17)",
+        "physics:localPos1": "(0, 0, 0)",
+        "physics:localRot0": "(1, 0, 0, 0)",
+        "physics:localRot1": "(1, 0, 0, 0)",
+        "physics:lowerLimit": "-60.0",
+        "physics:upperLimit": "30.0",
+        "physxJoint:maxJointVelocity": "687.5493774414062"
+      },
+      "relationships": {
+        "physics:body0": [
+          "/a2_t2d0_ultra/Geometry/base_link/left_hip_roll/left_hip_yaw/left_hip_pitch/left_tarsus"
+        ],
+        "physics:body1": [
+          "/a2_t2d0_ultra/Geometry/base_link/left_hip_roll/left_hip_yaw/left_hip_pitch/left_tarsus/left_toe_pitch"
+        ],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Physics/idx06_left_toe_roll",
+      "type": "PhysicsRevoluteJoint",
+      "attributes": {
+        "drive:angular:physics:damping": "0.0",
+        "drive:angular:physics:maxForce": "50.0",
+        "drive:angular:physics:stiffness": "0.0",
+        "drive:angular:physics:targetPosition": "0.0",
+        "drive:angular:physics:targetVelocity": "0.0",
+        "drive:angular:physics:type": "force",
+        "physics:axis": "Z",
+        "physics:breakForce": "inf",
+        "physics:breakTorque": "inf",
+        "physics:collisionEnabled": "False",
+        "physics:excludeFromArticulation": "False",
+        "physics:jointEnabled": "True",
+        "physics:localPos0": "(0, 0, 0)",
+        "physics:localPos1": "(0, 0, 0)",
+        "physics:localRot0": "(-0.70710677, 0.70710677, -4.8746746e-19, 5.551115e-17)",
+        "physics:localRot1": "(1, 0, 0, 0)",
+        "physics:lowerLimit": "-28.0",
+        "physics:upperLimit": "28.0",
+        "physxJoint:maxJointVelocity": "687.5493774414062"
+      },
+      "relationships": {
+        "physics:body0": [
+          "/a2_t2d0_ultra/Geometry/base_link/left_hip_roll/left_hip_yaw/left_hip_pitch/left_tarsus/left_toe_pitch"
+        ],
+        "physics:body1": [
+          "/a2_t2d0_ultra/Geometry/base_link/left_hip_roll/left_hip_yaw/left_hip_pitch/left_tarsus/left_toe_pitch/left_toe_roll"
+        ],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Physics/idx05_01_left_toe_motorA",
+      "type": "PhysicsFixedJoint",
+      "attributes": {
+        "physics:breakForce": "inf",
+        "physics:breakTorque": "inf",
+        "physics:collisionEnabled": "False",
+        "physics:excludeFromArticulation": "False",
+        "physics:jointEnabled": "True",
+        "physics:localPos0": "(-0.138, -6.938894e-18, -0.0315)",
+        "physics:localPos1": "(0, 0, 0)",
+        "physics:localRot0": "(-0.70710546, -1.3770638e-17, 2.7755576e-16, 0.7071081)",
+        "physics:localRot1": "(1, 0, 0, 0)"
+      },
+      "relationships": {
+        "physics:body0": [
+          "/a2_t2d0_ultra/Geometry/base_link/left_hip_roll/left_hip_yaw/left_hip_pitch/left_tarsus"
+        ],
+        "physics:body1": [
+          "/a2_t2d0_ultra/Geometry/base_link/left_hip_roll/left_hip_yaw/left_hip_pitch/left_tarsus/left_toe_A"
+        ],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Physics/idx05_01_left_toe_motorA_ball",
+      "type": "PhysicsFixedJoint",
+      "attributes": {
+        "physics:breakForce": "inf",
+        "physics:breakTorque": "inf",
+        "physics:collisionEnabled": "False",
+        "physics:excludeFromArticulation": "False",
+        "physics:jointEnabled": "True",
+        "physics:localPos0": "(0.062992, 0.001, -1.3877788e-17)",
+        "physics:localPos1": "(0, 0, 0)",
+        "physics:localRot0": "(-0.0000025973434, -0.70710546, -0.7071081, -0.000002597353)",
+        "physics:localRot1": "(1, 0, 0, 0)"
+      },
+      "relationships": {
+        "physics:body0": [
+          "/a2_t2d0_ultra/Geometry/base_link/left_hip_roll/left_hip_yaw/left_hip_pitch/left_tarsus/left_toe_A"
+        ],
+        "physics:body1": [
+          "/a2_t2d0_ultra/Geometry/base_link/left_hip_roll/left_hip_yaw/left_hip_pitch/left_tarsus/left_toe_A/left_toe_A_rod"
+        ],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Physics/idx06_01_left_toe_motorB",
+      "type": "PhysicsFixedJoint",
+      "attributes": {
+        "physics:breakForce": "inf",
+        "physics:breakTorque": "inf",
+        "physics:collisionEnabled": "False",
+        "physics:excludeFromArticulation": "False",
+        "physics:jointEnabled": "True",
+        "physics:localPos0": "(-0.232, 0, 0.0315)",
+        "physics:localPos1": "(0, 0, 0)",
+        "physics:localRot0": "(-0.70710546, -1.3770638e-17, 2.7755576e-16, 0.7071081)",
+        "physics:localRot1": "(1, 0, 0, 0)"
+      },
+      "relationships": {
+        "physics:body0": [
+          "/a2_t2d0_ultra/Geometry/base_link/left_hip_roll/left_hip_yaw/left_hip_pitch/left_tarsus"
+        ],
+        "physics:body1": [
+          "/a2_t2d0_ultra/Geometry/base_link/left_hip_roll/left_hip_yaw/left_hip_pitch/left_tarsus/left_toe_B"
+        ],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Physics/idx06_01_left_toe_motorB_ball",
+      "type": "PhysicsFixedJoint",
+      "attributes": {
+        "physics:breakForce": "inf",
+        "physics:breakTorque": "inf",
+        "physics:collisionEnabled": "False",
+        "physics:excludeFromArticulation": "False",
+        "physics:jointEnabled": "True",
+        "physics:localPos0": "(0.063, 0.001, 8.326673e-17)",
+        "physics:localPos1": "(0, 0, 0)",
+        "physics:localRot0": "(1.1075838e-12, -0.70712614, -0.70708746, 1.1078916e-12)",
+        "physics:localRot1": "(1, 0, 0, 0)"
+      },
+      "relationships": {
+        "physics:body0": [
+          "/a2_t2d0_ultra/Geometry/base_link/left_hip_roll/left_hip_yaw/left_hip_pitch/left_tarsus/left_toe_B"
+        ],
+        "physics:body1": [
+          "/a2_t2d0_ultra/Geometry/base_link/left_hip_roll/left_hip_yaw/left_hip_pitch/left_tarsus/left_toe_B/left_toe_B_rod"
+        ],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Physics/idx07_right_hip_roll",
+      "type": "PhysicsRevoluteJoint",
+      "attributes": {
+        "drive:angular:physics:damping": "0.0",
+        "drive:angular:physics:maxForce": "120.0",
+        "drive:angular:physics:stiffness": "0.0",
+        "drive:angular:physics:targetPosition": "0.0",
+        "drive:angular:physics:targetVelocity": "0.0",
+        "drive:angular:physics:type": "force",
+        "physics:axis": "Z",
+        "physics:breakForce": "inf",
+        "physics:breakTorque": "inf",
+        "physics:collisionEnabled": "False",
+        "physics:excludeFromArticulation": "False",
+        "physics:jointEnabled": "True",
+        "physics:localPos0": "(-0.0808, -0.105, -0.0652)",
+        "physics:localPos1": "(0, 0, 0)",
+        "physics:localRot0": "(0.65328, 0.27059814, 0.27059916, 0.65328246)",
+        "physics:localRot1": "(1, 0, 0, 0)",
+        "physics:lowerLimit": "-39.992454528808594",
+        "physics:upperLimit": "39.992454528808594",
+        "physxJoint:maxJointVelocity": "687.5493774414062"
+      },
+      "relationships": {
+        "physics:body0": [
+          "/a2_t2d0_ultra/Geometry/base_link"
+        ],
+        "physics:body1": [
+          "/a2_t2d0_ultra/Geometry/base_link/right_hip_roll"
+        ],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Physics/idx08_right_hip_yaw",
+      "type": "PhysicsRevoluteJoint",
+      "attributes": {
+        "drive:angular:physics:damping": "0.0",
+        "drive:angular:physics:maxForce": "120.0",
+        "drive:angular:physics:stiffness": "0.0",
+        "drive:angular:physics:targetPosition": "0.0",
+        "drive:angular:physics:targetVelocity": "0.0",
+        "drive:angular:physics:type": "force",
+        "physics:axis": "Z",
+        "physics:breakForce": "inf",
+        "physics:breakTorque": "inf",
+        "physics:collisionEnabled": "False",
+        "physics:excludeFromArticulation": "False",
+        "physics:jointEnabled": "True",
+        "physics:localPos0": "(0, -0.017, -0.0682)",
+        "physics:localPos1": "(0, 0, 0)",
+        "physics:localRot0": "(0.49999815, 0.5, -0.5, 0.50000185)",
+        "physics:localRot1": "(1, 0, 0, 0)",
+        "physics:lowerLimit": "-89.95437622070312",
+        "physics:upperLimit": "89.95437622070312",
+        "physxJoint:maxJointVelocity": "687.5493774414062"
+      },
+      "relationships": {
+        "physics:body0": [
+          "/a2_t2d0_ultra/Geometry/base_link/right_hip_roll"
+        ],
+        "physics:body1": [
+          "/a2_t2d0_ultra/Geometry/base_link/right_hip_roll/right_hip_yaw"
+        ],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Physics/idx09_right_hip_pitch",
+      "type": "PhysicsRevoluteJoint",
+      "attributes": {
+        "drive:angular:physics:damping": "0.0",
+        "drive:angular:physics:maxForce": "140.0",
+        "drive:angular:physics:stiffness": "0.0",
+        "drive:angular:physics:targetPosition": "0.0",
+        "drive:angular:physics:targetVelocity": "0.0",
+        "drive:angular:physics:type": "force",
+        "physics:axis": "Z",
+        "physics:breakForce": "inf",
+        "physics:breakTorque": "inf",
+        "physics:collisionEnabled": "False",
+        "physics:excludeFromArticulation": "False",
+        "physics:jointEnabled": "True",
+        "physics:localPos0": "(0, 0.02, 0.1205)",
+        "physics:localPos1": "(0, 0, 0)",
+        "physics:localRot0": "(-0.65328, -0.65328246, -0.27059814, 0.27059916)",
+        "physics:localRot1": "(1, 0, 0, 0)",
+        "physics:lowerLimit": "-110.0",
+        "physics:upperLimit": "45.0",
+        "physxJoint:maxJointVelocity": "687.5493774414062"
+      },
+      "relationships": {
+        "physics:body0": [
+          "/a2_t2d0_ultra/Geometry/base_link/right_hip_roll/right_hip_yaw"
+        ],
+        "physics:body1": [
+          "/a2_t2d0_ultra/Geometry/base_link/right_hip_roll/right_hip_yaw/right_hip_pitch"
+        ],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Physics/idx10_right_tarsus",
+      "type": "PhysicsRevoluteJoint",
+      "attributes": {
+        "drive:angular:physics:damping": "0.0",
+        "drive:angular:physics:maxForce": "140.0",
+        "drive:angular:physics:stiffness": "0.0",
+        "drive:angular:physics:targetPosition": "0.0",
+        "drive:angular:physics:targetVelocity": "0.0",
+        "drive:angular:physics:type": "force",
+        "physics:axis": "Z",
+        "physics:breakForce": "inf",
+        "physics:breakTorque": "inf",
+        "physics:collisionEnabled": "False",
+        "physics:excludeFromArticulation": "False",
+        "physics:jointEnabled": "True",
+        "physics:localPos0": "(-0.34, 6.938894e-18, -2.7755576e-17)",
+        "physics:localPos1": "(0, 0, 0)",
+        "physics:localRot0": "(1, 0, 0, 0)",
+        "physics:localRot1": "(1, 0, 0, 0)",
+        "physics:lowerLimit": "-5.0",
+        "physics:upperLimit": "140.0",
+        "physxJoint:maxJointVelocity": "687.5493774414062"
+      },
+      "relationships": {
+        "physics:body0": [
+          "/a2_t2d0_ultra/Geometry/base_link/right_hip_roll/right_hip_yaw/right_hip_pitch"
+        ],
+        "physics:body1": [
+          "/a2_t2d0_ultra/Geometry/base_link/right_hip_roll/right_hip_yaw/right_hip_pitch/right_tarsus"
+        ],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Physics/idx11_right_toe_pitch",
+      "type": "PhysicsRevoluteJoint",
+      "attributes": {
+        "drive:angular:physics:damping": "0.0",
+        "drive:angular:physics:maxForce": "50.0",
+        "drive:angular:physics:stiffness": "0.0",
+        "drive:angular:physics:targetPosition": "0.0",
+        "drive:angular:physics:targetVelocity": "0.0",
+        "drive:angular:physics:type": "force",
+        "physics:axis": "Z",
+        "physics:breakForce": "inf",
+        "physics:breakTorque": "inf",
+        "physics:collisionEnabled": "False",
+        "physics:excludeFromArticulation": "False",
+        "physics:jointEnabled": "True",
+        "physics:localPos0": "(-0.377, 0, 0)",
+        "physics:localPos1": "(0, 0, 0)",
+        "physics:localRot0": "(1, 0, 0, 0)",
+        "physics:localRot1": "(1, 0, 0, 0)",
+        "physics:lowerLimit": "-60.0",
+        "physics:upperLimit": "30.0",
+        "physxJoint:maxJointVelocity": "687.5493774414062"
+      },
+      "relationships": {
+        "physics:body0": [
+          "/a2_t2d0_ultra/Geometry/base_link/right_hip_roll/right_hip_yaw/right_hip_pitch/right_tarsus"
+        ],
+        "physics:body1": [
+          "/a2_t2d0_ultra/Geometry/base_link/right_hip_roll/right_hip_yaw/right_hip_pitch/right_tarsus/right_toe_pitch"
+        ],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Physics/idx12_right_toe_roll",
+      "type": "PhysicsRevoluteJoint",
+      "attributes": {
+        "drive:angular:physics:damping": "0.0",
+        "drive:angular:physics:maxForce": "50.0",
+        "drive:angular:physics:stiffness": "0.0",
+        "drive:angular:physics:targetPosition": "0.0",
+        "drive:angular:physics:targetVelocity": "0.0",
+        "drive:angular:physics:type": "force",
+        "physics:axis": "Z",
+        "physics:breakForce": "inf",
+        "physics:breakTorque": "inf",
+        "physics:collisionEnabled": "False",
+        "physics:excludeFromArticulation": "False",
+        "physics:jointEnabled": "True",
+        "physics:localPos0": "(0, 0, 0)",
+        "physics:localPos1": "(0, 0, 0)",
+        "physics:localRot0": "(-0.70710677, 0.70710677, -4.8746746e-19, 5.551115e-17)",
+        "physics:localRot1": "(1, 0, 0, 0)",
+        "physics:lowerLimit": "-28.0",
+        "physics:upperLimit": "28.0",
+        "physxJoint:maxJointVelocity": "687.5493774414062"
+      },
+      "relationships": {
+        "physics:body0": [
+          "/a2_t2d0_ultra/Geometry/base_link/right_hip_roll/right_hip_yaw/right_hip_pitch/right_tarsus/right_toe_pitch"
+        ],
+        "physics:body1": [
+          "/a2_t2d0_ultra/Geometry/base_link/right_hip_roll/right_hip_yaw/right_hip_pitch/right_tarsus/right_toe_pitch/right_toe_roll"
+        ],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Physics/idx11_01_right_toe_motorA",
+      "type": "PhysicsFixedJoint",
+      "attributes": {
+        "physics:breakForce": "inf",
+        "physics:breakTorque": "inf",
+        "physics:collisionEnabled": "False",
+        "physics:excludeFromArticulation": "False",
+        "physics:jointEnabled": "True",
+        "physics:localPos0": "(-0.138, 6.938894e-18, 0.0315)",
+        "physics:localPos1": "(0, 0, 0)",
+        "physics:localRot0": "(-0.70710546, -1.3770638e-17, 2.7755576e-16, 0.7071081)",
+        "physics:localRot1": "(1, 0, 0, 0)"
+      },
+      "relationships": {
+        "physics:body0": [
+          "/a2_t2d0_ultra/Geometry/base_link/right_hip_roll/right_hip_yaw/right_hip_pitch/right_tarsus"
+        ],
+        "physics:body1": [
+          "/a2_t2d0_ultra/Geometry/base_link/right_hip_roll/right_hip_yaw/right_hip_pitch/right_tarsus/right_toe_A"
+        ],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Physics/tn__idx11_01_right_toe_motorA_ball_zV0",
+      "type": "PhysicsFixedJoint",
+      "attributes": {
+        "physics:breakForce": "inf",
+        "physics:breakTorque": "inf",
+        "physics:collisionEnabled": "False",
+        "physics:excludeFromArticulation": "False",
+        "physics:jointEnabled": "True",
+        "physics:localPos0": "(0.062992, 0.0010021, 1.3877788e-17)",
+        "physics:localPos1": "(0, 0, 0)",
+        "physics:localRot0": "(0.0000025973434, -0.70710546, -0.7071081, 0.000002597353)",
+        "physics:localRot1": "(1, 0, 0, 0)"
+      },
+      "relationships": {
+        "physics:body0": [
+          "/a2_t2d0_ultra/Geometry/base_link/right_hip_roll/right_hip_yaw/right_hip_pitch/right_tarsus/right_toe_A"
+        ],
+        "physics:body1": [
+          "/a2_t2d0_ultra/Geometry/base_link/right_hip_roll/right_hip_yaw/right_hip_pitch/right_tarsus/right_toe_A/right_toe_A_rod"
+        ],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Physics/idx12_01_right_toe_motorB",
+      "type": "PhysicsFixedJoint",
+      "attributes": {
+        "physics:breakForce": "inf",
+        "physics:breakTorque": "inf",
+        "physics:collisionEnabled": "False",
+        "physics:excludeFromArticulation": "False",
+        "physics:jointEnabled": "True",
+        "physics:localPos0": "(-0.232, 0, -0.0315)",
+        "physics:localPos1": "(0, 0, 0)",
+        "physics:localRot0": "(-0.70710546, -1.3770638e-17, 2.7755576e-16, 0.7071081)",
+        "physics:localRot1": "(1, 0, 0, 0)"
+      },
+      "relationships": {
+        "physics:body0": [
+          "/a2_t2d0_ultra/Geometry/base_link/right_hip_roll/right_hip_yaw/right_hip_pitch/right_tarsus"
+        ],
+        "physics:body1": [
+          "/a2_t2d0_ultra/Geometry/base_link/right_hip_roll/right_hip_yaw/right_hip_pitch/right_tarsus/right_toe_B"
+        ],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Physics/idx12_01_right_toe_motorB_ball",
+      "type": "PhysicsFixedJoint",
+      "attributes": {
+        "physics:breakForce": "inf",
+        "physics:breakTorque": "inf",
+        "physics:collisionEnabled": "False",
+        "physics:excludeFromArticulation": "False",
+        "physics:jointEnabled": "True",
+        "physics:localPos0": "(0.062992, 0.001, 0)",
+        "physics:localPos1": "(0, 0, 0)",
+        "physics:localRot0": "(0.0000025974734, -0.70714086, -0.70707273, 0.000002597223)",
+        "physics:localRot1": "(1, 0, 0, 0)"
+      },
+      "relationships": {
+        "physics:body0": [
+          "/a2_t2d0_ultra/Geometry/base_link/right_hip_roll/right_hip_yaw/right_hip_pitch/right_tarsus/right_toe_B"
+        ],
+        "physics:body1": [
+          "/a2_t2d0_ultra/Geometry/base_link/right_hip_roll/right_hip_yaw/right_hip_pitch/right_tarsus/right_toe_B/right_toe_B_rod"
+        ],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Physics/idx27_head_joint1",
+      "type": "PhysicsRevoluteJoint",
+      "attributes": {
+        "drive:angular:physics:damping": "0.0",
+        "drive:angular:physics:maxForce": "inf",
+        "drive:angular:physics:stiffness": "0.0",
+        "drive:angular:physics:targetPosition": "0.0",
+        "drive:angular:physics:targetVelocity": "0.0",
+        "drive:angular:physics:type": "force",
+        "physics:axis": "Z",
+        "physics:breakForce": "inf",
+        "physics:breakTorque": "inf",
+        "physics:collisionEnabled": "False",
+        "physics:excludeFromArticulation": "False",
+        "physics:jointEnabled": "True",
+        "physics:localPos0": "(-0.03779, 0, 0.4101)",
+        "physics:localPos1": "(0, 0, 0)",
+        "physics:localRot0": "(1, 0, 0, 0)",
+        "physics:localRot1": "(1, 0, 0, 0)",
+        "physics:lowerLimit": "-126.05071258544922",
+        "physics:upperLimit": "126.05071258544922"
+      },
+      "relationships": {
+        "physics:body0": [
+          "/a2_t2d0_ultra/Geometry/base_link"
+        ],
+        "physics:body1": [
+          "/a2_t2d0_ultra/Geometry/base_link/head_link01"
+        ],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Physics/idx28_head_joint2",
+      "type": "PhysicsRevoluteJoint",
+      "attributes": {
+        "drive:angular:physics:damping": "0.0",
+        "drive:angular:physics:maxForce": "inf",
+        "drive:angular:physics:stiffness": "0.0",
+        "drive:angular:physics:targetPosition": "0.0",
+        "drive:angular:physics:targetVelocity": "0.0",
+        "drive:angular:physics:type": "force",
+        "physics:axis": "Z",
+        "physics:breakForce": "inf",
+        "physics:breakTorque": "inf",
+        "physics:collisionEnabled": "False",
+        "physics:excludeFromArticulation": "False",
+        "physics:jointEnabled": "True",
+        "physics:localPos0": "(-0.00501, 0, 0.16059)",
+        "physics:localPos1": "(0, 0, 0)",
+        "physics:localRot0": "(0.70710546, 0.7071081, 0, 0)",
+        "physics:localRot1": "(1, 0, 0, 0)",
+        "physics:lowerLimit": "-28.647890090942383",
+        "physics:upperLimit": "28.647890090942383"
+      },
+      "relationships": {
+        "physics:body0": [
+          "/a2_t2d0_ultra/Geometry/base_link/head_link01"
+        ],
+        "physics:body1": [
+          "/a2_t2d0_ultra/Geometry/base_link/head_link01/head_link02"
+        ],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Physics/logo_fixed",
+      "type": "PhysicsFixedJoint",
+      "attributes": {
+        "physics:breakForce": "inf",
+        "physics:breakTorque": "inf",
+        "physics:collisionEnabled": "False",
+        "physics:excludeFromArticulation": "False",
+        "physics:jointEnabled": "True",
+        "physics:localPos0": "(0, 0, 0)",
+        "physics:localPos1": "(0, 0, 0)",
+        "physics:localRot0": "(1, 0, 0, 0)",
+        "physics:localRot1": "(1, 0, 0, 0)"
+      },
+      "relationships": {
+        "physics:body0": [
+          "/a2_t2d0_ultra/Geometry/base_link"
+        ],
+        "physics:body1": [
+          "/a2_t2d0_ultra/Geometry/base_link/logo"
+        ],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Physics/idx13_left_arm_joint1",
+      "type": "PhysicsRevoluteJoint",
+      "attributes": {
+        "drive:angular:physics:damping": "0.0",
+        "drive:angular:physics:maxForce": "inf",
+        "drive:angular:physics:stiffness": "0.0",
+        "drive:angular:physics:targetPosition": "0.0",
+        "drive:angular:physics:targetVelocity": "0.0",
+        "drive:angular:physics:type": "force",
+        "physics:axis": "Z",
+        "physics:breakForce": "inf",
+        "physics:breakTorque": "inf",
+        "physics:collisionEnabled": "False",
+        "physics:excludeFromArticulation": "False",
+        "physics:jointEnabled": "True",
+        "physics:localPos0": "(-6.938894e-18, 0, -0.191)",
+        "physics:localPos1": "(0, 0, 0)",
+        "physics:localRot0": "(0.70710677, 1.6653345e-16, 1.6653345e-16, -0.70710677)",
+        "physics:localRot1": "(1, 0, 0, 0)",
+        "physics:lowerLimit": "-169.99658203125",
+        "physics:upperLimit": "169.99658203125"
+      },
+      "relationships": {
+        "physics:body0": [
+          "/a2_t2d0_ultra/Geometry/base_link/left_arm_link_base"
+        ],
+        "physics:body1": [
+          "/a2_t2d0_ultra/Geometry/base_link/left_arm_link_base/left_arm_link01"
+        ],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Physics/idx14_left_arm_joint2",
+      "type": "PhysicsRevoluteJoint",
+      "attributes": {
+        "drive:angular:physics:damping": "0.0",
+        "drive:angular:physics:maxForce": "inf",
+        "drive:angular:physics:stiffness": "0.0",
+        "drive:angular:physics:targetPosition": "0.0",
+        "drive:angular:physics:targetVelocity": "0.0",
+        "drive:angular:physics:type": "force",
+        "physics:axis": "Z",
+        "physics:breakForce": "inf",
+        "physics:breakTorque": "inf",
+        "physics:collisionEnabled": "False",
+        "physics:excludeFromArticulation": "False",
+        "physics:jointEnabled": "True",
+        "physics:localPos0": "(0, -6.938894e-18, 2.7755576e-17)",
+        "physics:localPos1": "(0, 0, 0)",
+        "physics:localRot0": "(-0.70710677, -0.70710677, 5.4763492e-17, -1.110223e-16)",
+        "physics:localRot1": "(1, 0, 0, 0)",
+        "physics:lowerLimit": "-30.0",
+        "physics:upperLimit": "95.0"
+      },
+      "relationships": {
+        "physics:body0": [
+          "/a2_t2d0_ultra/Geometry/base_link/left_arm_link_base/left_arm_link01"
+        ],
+        "physics:body1": [
+          "/a2_t2d0_ultra/Geometry/base_link/left_arm_link_base/left_arm_link01/left_arm_link02"
+        ],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Physics/idx15_left_arm_joint3",
+      "type": "PhysicsRevoluteJoint",
+      "attributes": {
+        "drive:angular:physics:damping": "0.0",
+        "drive:angular:physics:maxForce": "inf",
+        "drive:angular:physics:stiffness": "0.0",
+        "drive:angular:physics:targetPosition": "0.0",
+        "drive:angular:physics:targetVelocity": "0.0",
+        "drive:angular:physics:type": "force",
+        "physics:axis": "Z",
+        "physics:breakForce": "inf",
+        "physics:breakTorque": "inf",
+        "physics:collisionEnabled": "False",
+        "physics:excludeFromArticulation": "False",
+        "physics:jointEnabled": "True",
+        "physics:localPos0": "(0, -0.154, 6.938894e-18)",
+        "physics:localPos1": "(0, 0, 0)",
+        "physics:localRot0": "(0.70710677, 0.70710677, -1.1027465e-16, -2.7755576e-16)",
+        "physics:localRot1": "(1, 0, 0, 0)",
+        "physics:lowerLimit": "-169.99658203125",
+        "physics:upperLimit": "169.99658203125"
+      },
+      "relationships": {
+        "physics:body0": [
+          "/a2_t2d0_ultra/Geometry/base_link/left_arm_link_base/left_arm_link01/left_arm_link02"
+        ],
+        "physics:body1": [
+          "/a2_t2d0_ultra/Geometry/base_link/left_arm_link_base/left_arm_link01/left_arm_link02/left_arm_link03"
+        ],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Physics/idx16_left_arm_joint4",
+      "type": "PhysicsRevoluteJoint",
+      "attributes": {
+        "drive:angular:physics:damping": "0.0",
+        "drive:angular:physics:maxForce": "inf",
+        "drive:angular:physics:stiffness": "0.0",
+        "drive:angular:physics:targetPosition": "0.0",
+        "drive:angular:physics:targetVelocity": "0.0",
+        "drive:angular:physics:type": "force",
+        "physics:axis": "Z",
+        "physics:breakForce": "inf",
+        "physics:breakTorque": "inf",
+        "physics:collisionEnabled": "False",
+        "physics:excludeFromArticulation": "False",
+        "physics:jointEnabled": "True",
+        "physics:localPos0": "(0, -6.938894e-18, 0.093)",
+        "physics:localPos1": "(0, 0, 0)",
+        "physics:localRot0": "(0.5, -0.5, -0.5, 0.5)",
+        "physics:localRot1": "(1, 0, 0, 0)",
+        "physics:lowerLimit": "-120.0",
+        "physics:upperLimit": "0.0"
+      },
+      "relationships": {
+        "physics:body0": [
+          "/a2_t2d0_ultra/Geometry/base_link/left_arm_link_base/left_arm_link01/left_arm_link02/left_arm_link03"
+        ],
+        "physics:body1": [
+          "/a2_t2d0_ultra/Geometry/base_link/left_arm_link_base/left_arm_link01/left_arm_link02/left_arm_link03/left_arm_link04"
+        ],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Physics/idx17_left_arm_joint5",
+      "type": "PhysicsRevoluteJoint",
+      "attributes": {
+        "drive:angular:physics:damping": "0.0",
+        "drive:angular:physics:maxForce": "inf",
+        "drive:angular:physics:stiffness": "0.0",
+        "drive:angular:physics:targetPosition": "0.0",
+        "drive:angular:physics:targetVelocity": "0.0",
+        "drive:angular:physics:type": "force",
+        "physics:axis": "Z",
+        "physics:breakForce": "inf",
+        "physics:breakTorque": "inf",
+        "physics:collisionEnabled": "False",
+        "physics:excludeFromArticulation": "False",
+        "physics:jointEnabled": "True",
+        "physics:localPos0": "(0, -0.103, -5.551115e-17)",
+        "physics:localPos1": "(0, 0, 0)",
+        "physics:localRot0": "(0.70710677, 0.70710677, 1.2283815e-16, 4.165043e-17)",
+        "physics:localRot1": "(1, 0, 0, 0)",
+        "physics:lowerLimit": "-164.99981689453125",
+        "physics:upperLimit": "164.99981689453125"
+      },
+      "relationships": {
+        "physics:body0": [
+          "/a2_t2d0_ultra/Geometry/base_link/left_arm_link_base/left_arm_link01/left_arm_link02/left_arm_link03/left_arm_link04"
+        ],
+        "physics:body1": [
+          "/a2_t2d0_ultra/Geometry/base_link/left_arm_link_base/left_arm_link01/left_arm_link02/left_arm_link03/left_arm_link04/left_arm_link05"
+        ],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Physics/idx18_left_arm_joint6",
+      "type": "PhysicsRevoluteJoint",
+      "attributes": {
+        "drive:angular:physics:damping": "0.0",
+        "drive:angular:physics:maxForce": "inf",
+        "drive:angular:physics:stiffness": "0.0",
+        "drive:angular:physics:targetPosition": "0.0",
+        "drive:angular:physics:targetVelocity": "0.0",
+        "drive:angular:physics:type": "force",
+        "physics:axis": "Z",
+        "physics:breakForce": "inf",
+        "physics:breakTorque": "inf",
+        "physics:collisionEnabled": "False",
+        "physics:excludeFromArticulation": "False",
+        "physics:jointEnabled": "True",
+        "physics:localPos0": "(-0.01, 5.551115e-17, 0.1595)",
+        "physics:localPos1": "(0, 0, 0)",
+        "physics:localRot0": "(0.5, -0.5, 0.5, 0.5)",
+        "physics:localRot1": "(1, 0, 0, 0)",
+        "physics:lowerLimit": "-44.99999237060547",
+        "physics:upperLimit": "44.99999237060547"
+      },
+      "relationships": {
+        "physics:body0": [
+          "/a2_t2d0_ultra/Geometry/base_link/left_arm_link_base/left_arm_link01/left_arm_link02/left_arm_link03/left_arm_link04/left_arm_link05"
+        ],
+        "physics:body1": [
+          "/a2_t2d0_ultra/Geometry/base_link/left_arm_link_base/left_arm_link01/left_arm_link02/left_arm_link03/left_arm_link04/left_arm_link05/left_arm_link06"
+        ],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Physics/idx19_left_arm_joint7",
+      "type": "PhysicsRevoluteJoint",
+      "attributes": {
+        "drive:angular:physics:damping": "0.0",
+        "drive:angular:physics:maxForce": "inf",
+        "drive:angular:physics:stiffness": "0.0",
+        "drive:angular:physics:targetPosition": "0.0",
+        "drive:angular:physics:targetVelocity": "0.0",
+        "drive:angular:physics:type": "force",
+        "physics:axis": "Z",
+        "physics:breakForce": "inf",
+        "physics:breakTorque": "inf",
+        "physics:collisionEnabled": "False",
+        "physics:excludeFromArticulation": "False",
+        "physics:jointEnabled": "True",
+        "physics:localPos0": "(-1.110223e-16, 0, 0)",
+        "physics:localPos1": "(0, 0, 0)",
+        "physics:localRot0": "(0.70710677, 0.70710677, -5.551115e-17, 2.2963775e-16)",
+        "physics:localRot1": "(1, 0, 0, 0)",
+        "physics:lowerLimit": "-30.000070571899414",
+        "physics:upperLimit": "30.000070571899414"
+      },
+      "relationships": {
+        "physics:body0": [
+          "/a2_t2d0_ultra/Geometry/base_link/left_arm_link_base/left_arm_link01/left_arm_link02/left_arm_link03/left_arm_link04/left_arm_link05/left_arm_link06"
+        ],
+        "physics:body1": [
+          "/a2_t2d0_ultra/Geometry/base_link/left_arm_link_base/left_arm_link01/left_arm_link02/left_arm_link03/left_arm_link04/left_arm_link05/left_arm_link06/left_arm_link07"
+        ],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Physics/idx20_right_arm_joint1",
+      "type": "PhysicsRevoluteJoint",
+      "attributes": {
+        "drive:angular:physics:damping": "0.0",
+        "drive:angular:physics:maxForce": "inf",
+        "drive:angular:physics:stiffness": "0.0",
+        "drive:angular:physics:targetPosition": "0.0",
+        "drive:angular:physics:targetVelocity": "0.0",
+        "drive:angular:physics:type": "force",
+        "physics:axis": "Z",
+        "physics:breakForce": "inf",
+        "physics:breakTorque": "inf",
+        "physics:collisionEnabled": "False",
+        "physics:excludeFromArticulation": "False",
+        "physics:jointEnabled": "True",
+        "physics:localPos0": "(-6.938894e-18, 0, 0.191)",
+        "physics:localPos1": "(0, 0, 0)",
+        "physics:localRot0": "(0.70710677, 1.6653345e-16, 1.6653345e-16, -0.70710677)",
+        "physics:localRot1": "(1, 0, 0, 0)",
+        "physics:lowerLimit": "-169.99658203125",
+        "physics:upperLimit": "169.99658203125"
+      },
+      "relationships": {
+        "physics:body0": [
+          "/a2_t2d0_ultra/Geometry/base_link/right_arm_link_base"
+        ],
+        "physics:body1": [
+          "/a2_t2d0_ultra/Geometry/base_link/right_arm_link_base/right_arm_link01"
+        ],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Physics/idx21_right_arm_joint2",
+      "type": "PhysicsRevoluteJoint",
+      "attributes": {
+        "drive:angular:physics:damping": "0.0",
+        "drive:angular:physics:maxForce": "inf",
+        "drive:angular:physics:stiffness": "0.0",
+        "drive:angular:physics:targetPosition": "0.0",
+        "drive:angular:physics:targetVelocity": "0.0",
+        "drive:angular:physics:type": "force",
+        "physics:axis": "Z",
+        "physics:breakForce": "inf",
+        "physics:breakTorque": "inf",
+        "physics:collisionEnabled": "False",
+        "physics:excludeFromArticulation": "False",
+        "physics:jointEnabled": "True",
+        "physics:localPos0": "(0, 0, 2.7755576e-17)",
+        "physics:localPos1": "(0, 0, 0)",
+        "physics:localRot0": "(-0.70710677, -0.70710677, 5.4763492e-17, -1.110223e-16)",
+        "physics:localRot1": "(1, 0, 0, 0)",
+        "physics:lowerLimit": "-95.0",
+        "physics:upperLimit": "30.0"
+      },
+      "relationships": {
+        "physics:body0": [
+          "/a2_t2d0_ultra/Geometry/base_link/right_arm_link_base/right_arm_link01"
+        ],
+        "physics:body1": [
+          "/a2_t2d0_ultra/Geometry/base_link/right_arm_link_base/right_arm_link01/right_arm_link02"
+        ],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Physics/idx22_right_arm_joint3",
+      "type": "PhysicsRevoluteJoint",
+      "attributes": {
+        "drive:angular:physics:damping": "0.0",
+        "drive:angular:physics:maxForce": "inf",
+        "drive:angular:physics:stiffness": "0.0",
+        "drive:angular:physics:targetPosition": "0.0",
+        "drive:angular:physics:targetVelocity": "0.0",
+        "drive:angular:physics:type": "force",
+        "physics:axis": "Z",
+        "physics:breakForce": "inf",
+        "physics:breakTorque": "inf",
+        "physics:collisionEnabled": "False",
+        "physics:excludeFromArticulation": "False",
+        "physics:jointEnabled": "True",
+        "physics:localPos0": "(0, 0.154, 0)",
+        "physics:localPos1": "(0, 0, 0)",
+        "physics:localRot0": "(0.70710677, 0.70710677, -1.1027465e-16, -2.7755576e-16)",
+        "physics:localRot1": "(1, 0, 0, 0)",
+        "physics:lowerLimit": "-169.99658203125",
+        "physics:upperLimit": "169.99658203125"
+      },
+      "relationships": {
+        "physics:body0": [
+          "/a2_t2d0_ultra/Geometry/base_link/right_arm_link_base/right_arm_link01/right_arm_link02"
+        ],
+        "physics:body1": [
+          "/a2_t2d0_ultra/Geometry/base_link/right_arm_link_base/right_arm_link01/right_arm_link02/right_arm_link03"
+        ],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Physics/idx23_right_arm_joint4",
+      "type": "PhysicsRevoluteJoint",
+      "attributes": {
+        "drive:angular:physics:damping": "0.0",
+        "drive:angular:physics:maxForce": "inf",
+        "drive:angular:physics:stiffness": "0.0",
+        "drive:angular:physics:targetPosition": "0.0",
+        "drive:angular:physics:targetVelocity": "0.0",
+        "drive:angular:physics:type": "force",
+        "physics:axis": "Z",
+        "physics:breakForce": "inf",
+        "physics:breakTorque": "inf",
+        "physics:collisionEnabled": "False",
+        "physics:excludeFromArticulation": "False",
+        "physics:jointEnabled": "True",
+        "physics:localPos0": "(-5.551115e-17, 0, -0.093)",
+        "physics:localPos1": "(0, 0, 0)",
+        "physics:localRot0": "(0.5, -0.5, -0.5, 0.5)",
+        "physics:localRot1": "(1, 0, 0, 0)",
+        "physics:lowerLimit": "0.0",
+        "physics:upperLimit": "120.0"
+      },
+      "relationships": {
+        "physics:body0": [
+          "/a2_t2d0_ultra/Geometry/base_link/right_arm_link_base/right_arm_link01/right_arm_link02/right_arm_link03"
+        ],
+        "physics:body1": [
+          "/a2_t2d0_ultra/Geometry/base_link/right_arm_link_base/right_arm_link01/right_arm_link02/right_arm_link03/right_arm_link04"
+        ],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Physics/idx24_right_arm_joint5",
+      "type": "PhysicsRevoluteJoint",
+      "attributes": {
+        "drive:angular:physics:damping": "0.0",
+        "drive:angular:physics:maxForce": "inf",
+        "drive:angular:physics:stiffness": "0.0",
+        "drive:angular:physics:targetPosition": "0.0",
+        "drive:angular:physics:targetVelocity": "0.0",
+        "drive:angular:physics:type": "force",
+        "physics:axis": "Z",
+        "physics:breakForce": "inf",
+        "physics:breakTorque": "inf",
+        "physics:collisionEnabled": "False",
+        "physics:excludeFromArticulation": "False",
+        "physics:jointEnabled": "True",
+        "physics:localPos0": "(0, 0.103, 0)",
+        "physics:localPos1": "(0, 0, 0)",
+        "physics:localRot0": "(0.70710677, 0.70710677, 1.2283815e-16, 4.165043e-17)",
+        "physics:localRot1": "(1, 0, 0, 0)",
+        "physics:lowerLimit": "-164.99981689453125",
+        "physics:upperLimit": "164.99981689453125"
+      },
+      "relationships": {
+        "physics:body0": [
+          "/a2_t2d0_ultra/Geometry/base_link/right_arm_link_base/right_arm_link01/right_arm_link02/right_arm_link03/right_arm_link04"
+        ],
+        "physics:body1": [
+          "/a2_t2d0_ultra/Geometry/base_link/right_arm_link_base/right_arm_link01/right_arm_link02/right_arm_link03/right_arm_link04/right_arm_link05"
+        ],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Physics/idx25_right_arm_joint6",
+      "type": "PhysicsRevoluteJoint",
+      "attributes": {
+        "drive:angular:physics:damping": "0.0",
+        "drive:angular:physics:maxForce": "inf",
+        "drive:angular:physics:stiffness": "0.0",
+        "drive:angular:physics:targetPosition": "0.0",
+        "drive:angular:physics:targetVelocity": "0.0",
+        "drive:angular:physics:type": "force",
+        "physics:axis": "Z",
+        "physics:breakForce": "inf",
+        "physics:breakTorque": "inf",
+        "physics:collisionEnabled": "False",
+        "physics:excludeFromArticulation": "False",
+        "physics:jointEnabled": "True",
+        "physics:localPos0": "(-0.01, 5.551115e-17, -0.1595)",
+        "physics:localPos1": "(0, 0, 0)",
+        "physics:localRot0": "(0.5, -0.5, 0.5, 0.5)",
+        "physics:localRot1": "(1, 0, 0, 0)",
+        "physics:lowerLimit": "-44.99999237060547",
+        "physics:upperLimit": "44.99999237060547"
+      },
+      "relationships": {
+        "physics:body0": [
+          "/a2_t2d0_ultra/Geometry/base_link/right_arm_link_base/right_arm_link01/right_arm_link02/right_arm_link03/right_arm_link04/right_arm_link05"
+        ],
+        "physics:body1": [
+          "/a2_t2d0_ultra/Geometry/base_link/right_arm_link_base/right_arm_link01/right_arm_link02/right_arm_link03/right_arm_link04/right_arm_link05/right_arm_link06"
+        ],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Physics/idx26_right_arm_joint7",
+      "type": "PhysicsRevoluteJoint",
+      "attributes": {
+        "drive:angular:physics:damping": "0.0",
+        "drive:angular:physics:maxForce": "inf",
+        "drive:angular:physics:stiffness": "0.0",
+        "drive:angular:physics:targetPosition": "0.0",
+        "drive:angular:physics:targetVelocity": "0.0",
+        "drive:angular:physics:type": "force",
+        "physics:axis": "Z",
+        "physics:breakForce": "inf",
+        "physics:breakTorque": "inf",
+        "physics:collisionEnabled": "False",
+        "physics:excludeFromArticulation": "False",
+        "physics:jointEnabled": "True",
+        "physics:localPos0": "(1.110223e-16, 0, 0)",
+        "physics:localPos1": "(0, 0, 0)",
+        "physics:localRot0": "(0.70710677, 0.70710677, -5.551115e-17, 2.2963775e-16)",
+        "physics:localRot1": "(1, 0, 0, 0)",
+        "physics:lowerLimit": "-30.000070571899414",
+        "physics:upperLimit": "30.000070571899414"
+      },
+      "relationships": {
+        "physics:body0": [
+          "/a2_t2d0_ultra/Geometry/base_link/right_arm_link_base/right_arm_link01/right_arm_link02/right_arm_link03/right_arm_link04/right_arm_link05/right_arm_link06"
+        ],
+        "physics:body1": [
+          "/a2_t2d0_ultra/Geometry/base_link/right_arm_link_base/right_arm_link01/right_arm_link02/right_arm_link03/right_arm_link04/right_arm_link05/right_arm_link06/right_arm_link07"
+        ],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Physics/left_arm_joint07_fixed",
+      "type": "PhysicsFixedJoint",
+      "attributes": {
+        "physics:breakForce": "inf",
+        "physics:breakTorque": "inf",
+        "physics:collisionEnabled": "False",
+        "physics:excludeFromArticulation": "False",
+        "physics:jointEnabled": "True",
+        "physics:localPos0": "(-1.110223e-16, 5.551115e-17, 0)",
+        "physics:localPos1": "(0, 0, 0)",
+        "physics:localRot0": "(0.5, 0.5, -0.5, -0.5)",
+        "physics:localRot1": "(1, 0, 0, 0)"
+      },
+      "relationships": {
+        "physics:body0": [
+          "/a2_t2d0_ultra/Geometry/base_link/left_arm_link_base/left_arm_link01/left_arm_link02/left_arm_link03/left_arm_link04/left_arm_link05/left_arm_link06/left_arm_link07"
+        ],
+        "physics:body1": [
+          "/a2_t2d0_ultra/Geometry/base_link/left_arm_link_base/left_arm_link01/left_arm_link02/left_arm_link03/left_arm_link04/left_arm_link05/left_arm_link06/left_arm_link07/left_hand"
+        ],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Physics/left_wrist_motor_A_ball",
+      "type": "PhysicsFixedJoint",
+      "attributes": {
+        "physics:breakForce": "inf",
+        "physics:breakTorque": "inf",
+        "physics:collisionEnabled": "False",
+        "physics:excludeFromArticulation": "False",
+        "physics:jointEnabled": "True",
+        "physics:localPos0": "(0.005, 0.02245, 0.0245)",
+        "physics:localPos1": "(0, 0, 0)",
+        "physics:localRot0": "(0.007406787, 1.419667e-17, -0.9999726, -5.551115e-17)",
+        "physics:localRot1": "(1, 0, 0, 0)"
+      },
+      "relationships": {
+        "physics:body0": [
+          "/a2_t2d0_ultra/Geometry/base_link/left_arm_link_base/left_arm_link01/left_arm_link02/left_arm_link03/left_arm_link04/left_arm_link05"
+        ],
+        "physics:body1": [
+          "/a2_t2d0_ultra/Geometry/base_link/left_arm_link_base/left_arm_link01/left_arm_link02/left_arm_link03/left_arm_link04/left_arm_link05/left_wrist_motor_A"
+        ],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Physics/left_wrist_rod_A_joint",
+      "type": "PhysicsFixedJoint",
+      "attributes": {
+        "physics:breakForce": "inf",
+        "physics:breakTorque": "inf",
+        "physics:collisionEnabled": "False",
+        "physics:excludeFromArticulation": "False",
+        "physics:jointEnabled": "True",
+        "physics:localPos0": "(-1.3877788e-17, 0, -0.135015)",
+        "physics:localPos1": "(0, 0, 0)",
+        "physics:localRot0": "(4.4896458e-11, 4.6403853e-17, 1, -5.551115e-17)",
+        "physics:localRot1": "(1, 0, 0, 0)"
+      },
+      "relationships": {
+        "physics:body0": [
+          "/a2_t2d0_ultra/Geometry/base_link/left_arm_link_base/left_arm_link01/left_arm_link02/left_arm_link03/left_arm_link04/left_arm_link05/left_wrist_motor_A"
+        ],
+        "physics:body1": [
+          "/a2_t2d0_ultra/Geometry/base_link/left_arm_link_base/left_arm_link01/left_arm_link02/left_arm_link03/left_arm_link04/left_arm_link05/left_wrist_motor_A/left_wrist_rod_A"
+        ],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Physics/left_wrist_motor_B_ball",
+      "type": "PhysicsFixedJoint",
+      "attributes": {
+        "physics:breakForce": "inf",
+        "physics:breakTorque": "inf",
+        "physics:collisionEnabled": "False",
+        "physics:excludeFromArticulation": "False",
+        "physics:jointEnabled": "True",
+        "physics:localPos0": "(0.005, -0.02245, 0.0245)",
+        "physics:localPos1": "(0, 0, 0)",
+        "physics:localRot0": "(0.007406787, 1.419667e-17, -0.9999726, -5.551115e-17)",
+        "physics:localRot1": "(1, 0, 0, 0)"
+      },
+      "relationships": {
+        "physics:body0": [
+          "/a2_t2d0_ultra/Geometry/base_link/left_arm_link_base/left_arm_link01/left_arm_link02/left_arm_link03/left_arm_link04/left_arm_link05"
+        ],
+        "physics:body1": [
+          "/a2_t2d0_ultra/Geometry/base_link/left_arm_link_base/left_arm_link01/left_arm_link02/left_arm_link03/left_arm_link04/left_arm_link05/left_wrist_motor_B"
+        ],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Physics/left_wrist_rod_B_joint",
+      "type": "PhysicsFixedJoint",
+      "attributes": {
+        "physics:breakForce": "inf",
+        "physics:breakTorque": "inf",
+        "physics:collisionEnabled": "False",
+        "physics:excludeFromArticulation": "False",
+        "physics:jointEnabled": "True",
+        "physics:localPos0": "(-6.938894e-18, 0, -0.135015)",
+        "physics:localPos1": "(0, 0, 0)",
+        "physics:localRot0": "(4.4896458e-11, 4.6403853e-17, 1, -5.551115e-17)",
+        "physics:localRot1": "(1, 0, 0, 0)"
+      },
+      "relationships": {
+        "physics:body0": [
+          "/a2_t2d0_ultra/Geometry/base_link/left_arm_link_base/left_arm_link01/left_arm_link02/left_arm_link03/left_arm_link04/left_arm_link05/left_wrist_motor_B"
+        ],
+        "physics:body1": [
+          "/a2_t2d0_ultra/Geometry/base_link/left_arm_link_base/left_arm_link01/left_arm_link02/left_arm_link03/left_arm_link04/left_arm_link05/left_wrist_motor_B/left_wrist_rod_B"
+        ],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Physics/right_arm_joint07_fixed",
+      "type": "PhysicsFixedJoint",
+      "attributes": {
+        "physics:breakForce": "inf",
+        "physics:breakTorque": "inf",
+        "physics:collisionEnabled": "False",
+        "physics:excludeFromArticulation": "False",
+        "physics:jointEnabled": "True",
+        "physics:localPos0": "(1.110223e-16, 5.551115e-17, 0)",
+        "physics:localPos1": "(0, 0, 0)",
+        "physics:localRot0": "(0.5, -0.5, 0.5, -0.5)",
+        "physics:localRot1": "(1, 0, 0, 0)"
+      },
+      "relationships": {
+        "physics:body0": [
+          "/a2_t2d0_ultra/Geometry/base_link/right_arm_link_base/right_arm_link01/right_arm_link02/right_arm_link03/right_arm_link04/right_arm_link05/right_arm_link06/right_arm_link07"
+        ],
+        "physics:body1": [
+          "/a2_t2d0_ultra/Geometry/base_link/right_arm_link_base/right_arm_link01/right_arm_link02/right_arm_link03/right_arm_link04/right_arm_link05/right_arm_link06/right_arm_link07/right_hand"
+        ],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Physics/right_wrist_motor_A_ball",
+      "type": "PhysicsFixedJoint",
+      "attributes": {
+        "physics:breakForce": "inf",
+        "physics:breakTorque": "inf",
+        "physics:collisionEnabled": "False",
+        "physics:excludeFromArticulation": "False",
+        "physics:jointEnabled": "True",
+        "physics:localPos0": "(0.005, 0.02245, -0.0245)",
+        "physics:localPos1": "(0, 0, 0)",
+        "physics:localRot0": "(0.9999726, 9.9118876e-17, -0.007405101, 2.4286129e-17)",
+        "physics:localRot1": "(1, 0, 0, 0)"
+      },
+      "relationships": {
+        "physics:body0": [
+          "/a2_t2d0_ultra/Geometry/base_link/right_arm_link_base/right_arm_link01/right_arm_link02/right_arm_link03/right_arm_link04/right_arm_link05"
+        ],
+        "physics:body1": [
+          "/a2_t2d0_ultra/Geometry/base_link/right_arm_link_base/right_arm_link01/right_arm_link02/right_arm_link03/right_arm_link04/right_arm_link05/right_wrist_motor_A"
+        ],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Physics/right_wrist_rod_A_joint",
+      "type": "PhysicsFixedJoint",
+      "attributes": {
+        "physics:breakForce": "inf",
+        "physics:breakTorque": "inf",
+        "physics:collisionEnabled": "False",
+        "physics:excludeFromArticulation": "False",
+        "physics:jointEnabled": "True",
+        "physics:localPos0": "(0, 0, -0.135015)",
+        "physics:localPos1": "(0, 0, 0)",
+        "physics:localRot0": "(-4.4896586e-11, 6.071532e-17, -1, 0)",
+        "physics:localRot1": "(1, 0, 0, 0)"
+      },
+      "relationships": {
+        "physics:body0": [
+          "/a2_t2d0_ultra/Geometry/base_link/right_arm_link_base/right_arm_link01/right_arm_link02/right_arm_link03/right_arm_link04/right_arm_link05/right_wrist_motor_A"
+        ],
+        "physics:body1": [
+          "/a2_t2d0_ultra/Geometry/base_link/right_arm_link_base/right_arm_link01/right_arm_link02/right_arm_link03/right_arm_link04/right_arm_link05/right_wrist_motor_A/right_wrist_rod_A"
+        ],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Physics/right_wrist_motor_B_ball",
+      "type": "PhysicsFixedJoint",
+      "attributes": {
+        "physics:breakForce": "inf",
+        "physics:breakTorque": "inf",
+        "physics:collisionEnabled": "False",
+        "physics:excludeFromArticulation": "False",
+        "physics:jointEnabled": "True",
+        "physics:localPos0": "(0.005, -0.02245, -0.0245)",
+        "physics:localPos1": "(0, 0, 0)",
+        "physics:localRot0": "(0.9999726, 9.9118876e-17, -0.007405101, 2.4286129e-17)",
+        "physics:localRot1": "(1, 0, 0, 0)"
+      },
+      "relationships": {
+        "physics:body0": [
+          "/a2_t2d0_ultra/Geometry/base_link/right_arm_link_base/right_arm_link01/right_arm_link02/right_arm_link03/right_arm_link04/right_arm_link05"
+        ],
+        "physics:body1": [
+          "/a2_t2d0_ultra/Geometry/base_link/right_arm_link_base/right_arm_link01/right_arm_link02/right_arm_link03/right_arm_link04/right_arm_link05/right_wrist_motor_B"
+        ],
+        "proxyPrim": []
+      }
+    },
+    {
+      "path": "/a2_t2d0_ultra/Physics/right_wrist_rod_B_joint",
+      "type": "PhysicsFixedJoint",
+      "attributes": {
+        "physics:breakForce": "inf",
+        "physics:breakTorque": "inf",
+        "physics:collisionEnabled": "False",
+        "physics:excludeFromArticulation": "False",
+        "physics:jointEnabled": "True",
+        "physics:localPos0": "(0, 0, -0.135015)",
+        "physics:localPos1": "(0, 0, 0)",
+        "physics:localRot0": "(-4.4896586e-11, 6.071532e-17, -1, 0)",
+        "physics:localRot1": "(1, 0, 0, 0)"
+      },
+      "relationships": {
+        "physics:body0": [
+          "/a2_t2d0_ultra/Geometry/base_link/right_arm_link_base/right_arm_link01/right_arm_link02/right_arm_link03/right_arm_link04/right_arm_link05/right_wrist_motor_B"
+        ],
+        "physics:body1": [
+          "/a2_t2d0_ultra/Geometry/base_link/right_arm_link_base/right_arm_link01/right_arm_link02/right_arm_link03/right_arm_link04/right_arm_link05/right_wrist_motor_B/right_wrist_rod_B"
+        ],
+        "proxyPrim": []
+      }
+    }
+  ],
+  "scope": "Composed authored properties, not PhysX runtime validation"
+}

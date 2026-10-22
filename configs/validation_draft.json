@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "status": "draft",
+  "training_seeds": null,
+  "evaluation_seeds": null,
+  "command_range": null,
+  "numeric_tolerances": null,
+  "behavior_thresholds": null,
+  "minimum_scenario_coverage": null,
+  "legacy_reference_only": {
+    "r172_stop_mean_horizontal_speed_mps": 0.02
+  },
+  "note": "Fill and freeze thresholds before formal training. Null is unknown, never zero or pass."
+}

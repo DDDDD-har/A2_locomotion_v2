@@ -1,0 +1,107 @@
+/agibot/software/v0/share/robot_model/resource/urdf/raise_a2_p1d2_flagship/model-bak.urdf
+/agibot/software/v0/share/robot_model/resource/urdf/raise_a2_p1d2_flagship/model.urdf
+/agibot/software/v0/share/robot_model/resource/urdf/raise_a2_p1d2_flagship/model_ankle.urdf
+/agibot/software/v0/share/robot_model/resource/urdf/raise_a2_p1d2_flagship/model_wrist.urdf
+/agibot/software/v0/share/robot_model/resource/urdf/raise_a2_p1d2_flagship/model_wt_hand.urdf
+/agibot/software/v0/share/robot_model/resource/urdf/raise_a2_p1d2_flagship/model_wt_head.urdf
+/agibot/software/v0/bin/motion_control: ELF 64-bit LSB pie executable, x86-64, version 1 (GNU/Linux), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=1f0e12cc43848502afe19bf8c665f713f4d99e16, for GNU/Linux 3.2.0, with debug_info, not stripped
+00000000002adc40 t _GLOBAL__sub_I_mpc_observation__type_support.cpp
+00000000002adc80 t _GLOBAL__sub_I_mpc_observation__type_support.cpp
+00000000002adce0 t _GLOBAL__sub_I_mpc_observation__type_support.cpp
+00000000006f2480 T rosidl_typesupport_fastrtps_cpp__get_message_type_support_handle__ocs2_msgs__msg__MpcObservation
+00000000006f1ff0 T rosidl_typesupport_introspection_cpp__get_message_type_support_handle__ocs2_msgs__msg__MpcObservation
+00000000012efb18 b guard variable for mc::runner::RlControllerDance::ComputeObs3()::H_act
+00000000012efc90 b guard variable for mc::runner::RlControllerDance::ComputeObs3()::H_rpy
+00000000012efc30 b guard variable for mc::runner::RlControllerDance::ComputeObs3()::H_avel
+00000000012efbd0 b guard variable for mc::runner::RlControllerDance::ComputeObs3()::H_qpos
+00000000012efb70 b guard variable for mc::runner::RlControllerDance::ComputeObs3()::H_qvel
+00000000012efcf0 b guard variable for mc::runner::RlControllerDance::ComputeObs3()::H_phase
+00000000012ef168 u guard variable for aimrte::db::GetType<mc::parameter::details::LearningController>()::type_name
+00000000012f0218 u guard variable for aimrte::db::GetType<mc::parameter::details::LearningControllerWbc>()::type_name
+00000000012f0498 u guard variable for aimrte::db::GetType<mc::parameter::details::LearningControllerWbc2>()::type_name
+00000000012ef3d8 u guard variable for aimrte::db::GetType<mc::parameter::details::LearningControllerDance>()::type_name
+00000000006f1f60 T rosidl_message_type_support_t const* rosidl_typesupport_cpp::get_message_type_support_handle<ocs2_msgs::msg::MpcObservation_<std::allocator<void> > >()
+00000000004a9f20 T mc::runner::RlController::EnterCheck()
+000000000015f686 t mc::runner::RlController::EnterCheck() [clone .cold]
+00000000004b13b0 T mc::runner::RlController::UpdateGait(Eigen::Matrix<double, 3, 1, 0, 3, 1> const&)
+000000000015fc80 t mc::runner::RlController::UpdateGait(Eigen::Matrix<double, 3, 1, 0, 3, 1> const&) [clone .cold]
+00000000004a8ed0 T mc::runner::RlController::getSwingPhase(int)
+00000000004b0100 T mc::runner::RlController::LoadMoCapData(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+000000000015f96c t mc::runner::RlController::LoadMoCapData(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) [clone .cold]
+00000000004a8f50 T mc::runner::RlController::getStancePhase(int)
+00000000004b21d0 T mc::runner::RlController::ComputeObservations()
+000000000015fcc8 t mc::runner::RlController::ComputeObservations() [clone .cold]
+00000000004af570 T mc::runner::RlController::UpdateMocapSwingArm()
+00000000004b9d50 T mc::runner::RlController::Run()
+000000000015fdce t mc::runner::RlController::Run() [clone .cold]
+00000000004b3550 T mc::runner::RlController::Init()
+000000000015fd54 t mc::runner::RlController::Init() [clone .cold]
+00000000004a88b0 T mc::runner::RlController::ExitCheck()
+00000000004c9c20 T mc::runner::RlController::RlController(std::shared_ptr<mc::data_board::DataBased> const&, std::shared_ptr<mc::data_board::DataBoard> const&)
+00000000004c9c20 T mc::runner::RlController::RlController(std::shared_ptr<mc::data_board::DataBased> const&, std::shared_ptr<mc::data_board::DataBoard> const&)
+0000000000160c60 t mc::runner::RlController::RlController(std::shared_ptr<mc::data_board::DataBased> const&, std::shared_ptr<mc::data_board::DataBoard> const&) [clone .cold]
+0000000000410df0 W mc::runner::RlController::~RlController()
+00000000004109c0 W mc::runner::RlController::~RlController()
+00000000004109c0 W mc::runner::RlController::~RlController()
+00000000005070d0 T mc::runner::RlControllerWbc::UpdateGait(Eigen::Matrix<double, 3, 1, 0, 3, 1> const&)
+0000000000509eb0 T mc::runner::RlControllerWbc::LoadMoCapData(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+0000000000167e1a t mc::runner::RlControllerWbc::LoadMoCapData(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) [clone .cold]
+0000000000517750 T mc::runner::RlControllerWbc::ComputeObservations()
+00000000001690d6 t mc::runner::RlControllerWbc::ComputeObservations() [clone .cold]
+00000000005070f0 T mc::runner::RlControllerWbc::UpdateMocapSwingArm()
+0000000000519b90 T mc::runner::RlControllerWbc::Run()
+00000000001691a8 t mc::runner::RlControllerWbc::Run() [clone .cold]
+0000000000506960 T mc::runner::RlControllerWbc::Init()
+0000000000167dd4 t mc::runner::RlControllerWbc::Init() [clone .cold]
+0000000000506710 T mc::runner::RlControllerWbc::ExitCheck()
+0000000000516240 T mc::runner::RlControllerWbc::RlControllerWbc(std::shared_ptr<mc::data_board::DataBased> const&, std::shared_ptr<mc::data_board::DataBoard> const&)
+0000000000516240 T mc::runner::RlControllerWbc::RlControllerWbc(std::shared_ptr<mc::data_board::DataBased> const&, std::shared_ptr<mc::data_board::DataBoard> const&)
+00000000001680d8 t mc::runner::RlControllerWbc::RlControllerWbc(std::shared_ptr<mc::data_board::DataBased> const&, std::shared_ptr<mc::data_board::DataBoard> const&) [clone .cold]
+0000000000410990 W mc::runner::RlControllerWbc::~RlControllerWbc()
+0000000000410780 W mc::runner::RlControllerWbc::~RlControllerWbc()
+0000000000410780 W mc::runner::RlControllerWbc::~RlControllerWbc()
+000000000051b450 T mc::runner::RlControllerWbc2::EnterCheck()
+000000000051c1b0 T mc::runner::RlControllerWbc2::UpdateGait(Eigen::Matrix<double, 6, 1, 0, 6, 1> const&)
+0000000000521490 T mc::runner::RlControllerWbc2::LoadMoCapData(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+00000000001696ae t mc::runner::RlControllerWbc2::LoadMoCapData(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) [clone .cold]
+0000000000531400 T mc::runner::RlControllerWbc2::ComputeObservations()
+000000000016abb0 t mc::runner::RlControllerWbc2::ComputeObservations() [clone .cold]
+000000000051c1d0 T mc::runner::RlControllerWbc2::UpdateMocapSwingArm()
+0000000000533b30 T mc::runner::RlControllerWbc2::Run()
+000000000016ac38 t mc::runner::RlControllerWbc2::Run() [clone .cold]
+0000000000522830 T mc::runner::RlControllerWbc2::Init()
+00000000001699b6 t mc::runner::RlControllerWbc2::Init() [clone .cold]
+000000000051bd20 T mc::runner::RlControllerWbc2::ExitCheck()
+000000000052fb80 T mc::runner::RlControllerWbc2::RlControllerWbc2(std::shared_ptr<mc::data_board::DataBased> const&, std::shared_ptr<mc::data_board::DataBoard> const&)
+000000000052fb80 T mc::runner::RlControllerWbc2::RlControllerWbc2(std::shared_ptr<mc::data_board::DataBased> const&, std::shared_ptr<mc::data_board::DataBoard> const&)
+000000000016a5ba t mc::runner::RlControllerWbc2::RlControllerWbc2(std::shared_ptr<mc::data_board::DataBased> const&, std::shared_ptr<mc::data_board::DataBoard> const&) [clone .cold]
+0000000000410750 W mc::runner::RlControllerWbc2::~RlControllerWbc2()
+0000000000410470 W mc::runner::RlControllerWbc2::~RlControllerWbc2()
+0000000000410470 W mc::runner::RlControllerWbc2::~RlControllerWbc2()
+00000000004de6d0 T mc::runner::RlControllerDance::EnterCheck()
+000000000016181c t mc::runner::RlControllerDance::EnterCheck() [clone .cold]
+0000000000503480 T mc::runner::RlControllerDance::UpdateGait(Eigen::Matrix<double, 3, 1, 0, 3, 1> const&)
+0000000000166eb2 t mc::runner::RlControllerDance::UpdateGait(Eigen::Matrix<double, 3, 1, 0, 3, 1> const&) [clone .cold]
+00000000004f3b80 T mc::runner::RlControllerDance::ComputeObs1()
+0000000000164690 t mc::runner::RlControllerDance::ComputeObs1() [clone .cold]
+00000000004f9380 T mc::runner::RlControllerDance::ComputeObs2()
+0000000000165888 t mc::runner::RlControllerDance::ComputeObs2() [clone .cold]
+0000000000500850 T mc::runner::RlControllerDance::ComputeObs3()
+0000000000166ae8 t mc::runner::RlControllerDance::ComputeObs3() [clone .cold]
+00000000004dec80 T mc::runner::RlControllerDance::DanceEndReset()
+00000000001619d8 t mc::runner::RlControllerDance::DanceEndReset() [clone .cold]
+00000000004e1a00 T mc::runner::RlControllerDance::CalEquivalentDesPos(Eigen::Matrix<double, -1, 1, 0, -1, 1>&, Eigen::Matrix<double, -1, 1, 0, -1, 1> const&, Eigen::Matrix<double, -1, 1, 0, -1, 1> const&, Eigen::Matrix<double, -1, 1, 0, -1, 1> const&, Eigen::Matrix<double, -1, 1, 0, -1, 1> const&, Eigen::Matrix<double, -1, 1, 0, -1, 1> const&)
+00000000005042f0 T mc::runner::RlControllerDance::ComputeStandObservations()
+000000000016700e t mc::runner::RlControllerDance::ComputeStandObservations() [clone .cold]
+00000000004e3930 T mc::runner::RlControllerDance::Run()
+0000000000161a68 t mc::runner::RlControllerDance::Run() [clone .cold]
+00000000004ddef0 T mc::runner::RlControllerDance::Init()
+00000000001617da t mc::runner::RlControllerDance::Init() [clone .cold]
+00000000004deda0 T mc::runner::RlControllerDance::ExitCheck()
+00000000001619fc t mc::runner::RlControllerDance::ExitCheck() [clone .cold]
+00000000004ebd40 T mc::runner::RlControllerDance::RlControllerDance(std::shared_ptr<mc::data_board::DataBased> const&, std::shared_ptr<mc::data_board::DataBoard> const&)
+00000000004ebd40 T mc::runner::RlControllerDance::RlControllerDance(std::shared_ptr<mc::data_board::DataBased> const&, std::shared_ptr<mc::data_board::DataBoard> const&)
+0000000000162792 t mc::runner::RlControllerDance::RlControllerDance(std::shared_ptr<mc::data_board::DataBased> const&, std::shared_ptr<mc::data_board::DataBoard> const&) [clone .cold]
+000000000040f5c0 W mc::runner::RlControllerDance::~RlControllerDance()
+000000000040f360 W mc::runner::RlControllerDance::~RlControllerDance()
+000000000040f360 W mc::runner::RlControllerDance::~RlControllerDance()

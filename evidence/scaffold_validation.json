@@ -1,0 +1,84 @@
+{
+  "date": "2026-10-22",
+  "python_syntax": "passed",
+  "pyproject_parse": "passed",
+  "checks": [
+    {
+      "command": [
+        "python",
+        "scripts/check_project.py"
+      ],
+      "returncode": 0,
+      "result": {
+        "structure_pass": true,
+        "errors": [],
+        "warnings": [
+          "legacy: working tree was dirty at scaffold creation",
+          "unitree_reference: working tree was dirty at scaffold creation",
+          "official_deploy: working tree was dirty at scaffold creation"
+        ],
+        "deployment_gate_pass": false,
+        "deployment_blockers": [
+          "action_history_and_postprocessing",
+          "asset_variant_and_actuator_parity",
+          "command_filter_and_phase",
+          "effective_config_resolution",
+          "est_vel_semantics_and_consumers",
+          "full_official_simulation_path",
+          "history_initialization_and_update",
+          "model_loading_constraints",
+          "model_selection_and_switching",
+          "normalization_and_clipping_order",
+          "observation_fields_order_frames_units",
+          "startup_exit_and_control_ownership",
+          "contract_status",
+          "selected_slot_and_validated_range",
+          "numerical_parity",
+          "closed_loop_simulation",
+          "factory_loading",
+          "frozen_validation_protocol"
+        ],
+        "note": "Metadata checks only; no training, inference, simulation or hardware test."
+      }
+    },
+    {
+      "command": [
+        "python",
+        "scripts/check_project.py",
+        "--require-deployable"
+      ],
+      "returncode": 2,
+      "result": {
+        "structure_pass": true,
+        "errors": [],
+        "warnings": [
+          "legacy: working tree was dirty at scaffold creation",
+          "unitree_reference: working tree was dirty at scaffold creation",
+          "official_deploy: working tree was dirty at scaffold creation"
+        ],
+        "deployment_gate_pass": false,
+        "deployment_blockers": [
+          "action_history_and_postprocessing",
+          "asset_variant_and_actuator_parity",
+          "command_filter_and_phase",
+          "effective_config_resolution",
+          "est_vel_semantics_and_consumers",
+          "full_official_simulation_path",
+          "history_initialization_and_update",
+          "model_loading_constraints",
+          "model_selection_and_switching",
+          "normalization_and_clipping_order",
+          "observation_fields_order_frames_units",
+          "startup_exit_and_control_ownership",
+          "contract_status",
+          "selected_slot_and_validated_range",
+          "numerical_parity",
+          "closed_loop_simulation",
+          "factory_loading",
+          "frozen_validation_protocol"
+        ],
+        "note": "Metadata checks only; no training, inference, simulation or hardware test."
+      }
+    }
+  ]
+}

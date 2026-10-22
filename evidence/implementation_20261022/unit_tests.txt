@@ -1,0 +1,12 @@
+test_action_order_and_serialized_reproduction (test_control.Tests.test_action_order_and_serialized_reproduction) ... ok
+test_command_boundaries (test_control.Tests.test_command_boundaries) ... ok
+test_explicit_observations (test_control.Tests.test_explicit_observations) ... ok
+test_history_timing_reset_and_read_invariance (test_control.Tests.test_history_timing_reset_and_read_invariance) ... ok
+test_joint_permutation_and_inverse (test_control.Tests.test_joint_permutation_and_inverse) ... ok
+test_newest_zero_prefix_and_atomic_rejection (test_control.Tests.test_newest_zero_prefix_and_atomic_rejection) ... ok
+test_reward_dt_and_gates (test_control.Tests.test_reward_dt_and_gates) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.000s
+
+OK

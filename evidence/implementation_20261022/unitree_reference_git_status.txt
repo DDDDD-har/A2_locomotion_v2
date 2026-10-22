@@ -1,0 +1,22 @@
+ M deploy/robots/g1_29dof/CMakeLists.txt
+ M scripts/list_envs.py
+ M scripts/rsl_rl/play.py
+ M scripts/rsl_rl/train.py
+ M source/unitree_rl_lab/unitree_rl_lab/assets/robots/unitree.py
+ M source/unitree_rl_lab/unitree_rl_lab/tasks/locomotion/agents/rsl_rl_ppo_cfg.py
+ M source/unitree_rl_lab/unitree_rl_lab/tasks/locomotion/mdp/__init__.py
+ M source/unitree_rl_lab/unitree_rl_lab/tasks/locomotion/mdp/curriculums.py
+ M source/unitree_rl_lab/unitree_rl_lab/tasks/locomotion/robots/g1/29dof/velocity_env_cfg.py
+ M source/unitree_rl_lab/unitree_rl_lab/tasks/locomotion/robots/go2/velocity_env_cfg.py
+ M source/unitree_rl_lab/unitree_rl_lab/tasks/locomotion/robots/h1/velocity_env_cfg.py
+ M source/unitree_rl_lab/unitree_rl_lab/tasks/mimic/agents/rsl_rl_ppo_cfg.py
+ M source/unitree_rl_lab/unitree_rl_lab/tasks/mimic/robots/g1_29dof/dance_102/tracking_env_cfg.py
+ M source/unitree_rl_lab/unitree_rl_lab/tasks/mimic/robots/g1_29dof/gangnanm_style/tracking_env_cfg.py
+ M source/unitree_rl_lab/unitree_rl_lab/utils/export_deploy_cfg.py
+ M unitree_rl_lab.sh
+?? scripts/_isaac_python_bootstrap.py
+?? scripts/rsl_rl/g1_health_report.py
+?? scripts/rsl_rl/live_training_dashboard.sh
+?? source/unitree_rl_lab/unitree_rl_lab/assets/robots/agibot.py
+?? source/unitree_rl_lab/unitree_rl_lab/tasks/locomotion/mdp/agibot_a2.py
+?? source/unitree_rl_lab/unitree_rl_lab/tasks/locomotion/robots/agibot/
